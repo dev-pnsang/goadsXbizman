@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GOADS × Bizman Media — WorkForce Enterprise</title>
+    <meta name="description" content="Hồ sơ giải pháp WorkForce Enterprise: 9 module, 13 phân hệ, 155 chức năng cho OOH/DOOH." />
+    <link rel="stylesheet" href="fonts/fonts.css" />
+    <link rel="stylesheet" href="css/deck.css" />
+  </head>
+  <body>
+    <div class="progress"><i id="progress"></i></div>
+    <div class="viewport" id="viewport"><div class="stage" id="stage"></div></div>
+
+    <div class="dock" id="dock">
+      <button id="btn-prev" title="Trước (←)">←</button>
+      <span class="count" id="count">1 / 1</span>
+      <button id="btn-next" title="Sau (→)">→</button>
+      <span class="sep"></span>
+      <button id="btn-toc" title="Mục lục (M)">Mục lục</button>
+      <button id="btn-lib" class="accent" title="Thư viện chức năng (L)">Thư viện 155 chức năng</button>
+      <button id="btn-full" title="Toàn màn hình (F)">⛶</button>
+    </div>
+
+    <div class="overlay" id="toc" hidden>
+      <div class="panel panel-sm">
+        <div class="panel-head"><h3>Mục lục</h3><button class="x" data-close>✕</button></div>
+        <div class="toc-list" id="toc-list"></div>
+      </div>
+    </div>
+
+    <div class="overlay" id="lib" hidden>
+      <div class="lib">
+        <div class="lib-head">
+          <div class="lib-title">Thư viện chức năng <em id="lib-n"></em></div>
+          <input id="lib-q" type="search" placeholder="Tìm chức năng, mã MOD…" autocomplete="off" />
+          <button class="x" data-close>✕</button>
+        </div>
+        <div class="lib-tabs" id="lib-tabs"></div>
+        <div class="lib-grid" id="lib-grid"></div>
+      </div>
+    </div>
+
+    <div class="overlay viewer" id="viewer" hidden>
+      <button class="x v-close" data-close>✕</button>
+      <button class="v-nav v-prev" id="v-prev">‹</button>
+      <div class="v-body">
+        <div class="v-img"><img id="v-img" alt="" /></div>
+        <div class="v-info">
+          <div class="v-tags" id="v-tags"></div>
+          <h2 id="v-name"></h2>
+          <p id="v-desc"></p>
+          <div class="v-foot" id="v-foot"></div>
+        </div>
+      </div>
+      <button class="v-nav v-next" id="v-next">›</button>
+    </div>
+
+    <script src="js/deck.js"></script>
+  </body>
+</html>

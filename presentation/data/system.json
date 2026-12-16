@@ -1,0 +1,2674 @@
+{
+  "system": {
+    "name": "WorkForce Enterprise Platform",
+    "brand": "GOADS × Bizman Media",
+    "client": "Bizman Media",
+    "provider": "Công ty Cổ phần Công nghệ và Truyền thông GOADS",
+    "slogan": "Nền tảng quản trị & điều hành toàn diện cho doanh nghiệp quảng cáo ngoài trời và màn hình số (OOH/DOOH)",
+    "quoteNo": "GOADS-BG-2612-01",
+    "moduleCount": 9,
+    "subsystemCount": 13,
+    "featureCount": 155,
+    "logo": "assets/brand/logo-goads.png",
+    "logoClient": "assets/brand/logo-bizman.png",
+    "hero": "assets/overview/hero.jpg",
+    "architecture": "assets/overview/architecture.jpg"
+  },
+  "subsystemsCatalog": [
+    {
+      "id": "ss01",
+      "code": "PH01",
+      "name": "Quản trị tài nguyên, vị trí & hiệu quả đầu tư",
+      "short": "Tài nguyên & vị trí",
+      "desc": "Quản lý vị trí quảng cáo, màn hình LED và hiệu quả đầu tư CAPEX/OPEX.",
+      "modules": [
+        "MOD08",
+        "MOD05",
+        "MOD06"
+      ],
+      "cover": "assets/subsystems/ss01.jpg",
+      "featureCount": 19
+    },
+    {
+      "id": "ss02",
+      "code": "PH02",
+      "name": "Tồn kho slot, độ phủ & thời lượng trống",
+      "short": "Tồn kho slot",
+      "desc": "Theo dõi slot trống/đã bán, fill rate và thời lượng phát còn trống theo màn hình.",
+      "modules": [
+        "MOD09",
+        "MOD05"
+      ],
+      "cover": "assets/subsystems/ss02.jpg",
+      "featureCount": 5
+    },
+    {
+      "id": "ss03",
+      "code": "PH03",
+      "name": "Đo lường khán giả bằng AI camera",
+      "short": "AI Camera",
+      "desc": "Edge AI đo lưu lượng, lượt nhìn và xác minh hiển thị thực tế trên màn hình.",
+      "modules": [
+        "MOD08"
+      ],
+      "cover": "assets/subsystems/ss03.jpg",
+      "featureCount": 3
+    },
+    {
+      "id": "ss04",
+      "code": "PH04",
+      "name": "Kinh doanh & khách hàng (CRM)",
+      "short": "CRM & bán hàng",
+      "desc": "CRM, pipeline, báo giá, hợp đồng, hoa hồng và chăm sóc khách hàng.",
+      "modules": [
+        "MOD05"
+      ],
+      "cover": "assets/subsystems/ss04.jpg",
+      "featureCount": 18
+    },
+    {
+      "id": "ss05",
+      "code": "PH05",
+      "name": "Triển khai chiến dịch & vận hành nội dung (CMS)",
+      "short": "CMS & chiến dịch",
+      "desc": "Điều phối chiến dịch, thư viện media, lịch phát và phân phối nội dung tới màn hình.",
+      "modules": [
+        "MOD09",
+        "MOD08"
+      ],
+      "cover": "assets/subsystems/ss05.jpg",
+      "featureCount": 18
+    },
+    {
+      "id": "ss06",
+      "code": "PH06",
+      "name": "Đối soát, nghiệm thu & cổng khách hàng",
+      "short": "Đối soát & portal",
+      "desc": "Proof of Play/Display, phát bù, nghiệm thu và cổng khách hàng tự phục vụ.",
+      "modules": [
+        "MOD09",
+        "MOD03"
+      ],
+      "cover": "assets/subsystems/ss06.jpg",
+      "featureCount": 20
+    },
+    {
+      "id": "ss07",
+      "code": "PH07",
+      "name": "Bảo trì & quản lý tài sản",
+      "short": "Bảo trì & tài sản",
+      "desc": "Bảo trì định kỳ, work order, linh kiện và theo dõi chi phí sửa chữa theo tài sản.",
+      "modules": [
+        "MOD08",
+        "MOD07"
+      ],
+      "cover": "assets/subsystems/ss07.jpg",
+      "featureCount": 12
+    },
+    {
+      "id": "ss08",
+      "code": "PH08",
+      "name": "Công việc & dự án",
+      "short": "Công việc & dự án",
+      "desc": "Quản lý dự án, task, Kanban, Gantt, time tracking và nghiệm thu công việc.",
+      "modules": [
+        "MOD04"
+      ],
+      "cover": "assets/subsystems/ss08.jpg",
+      "featureCount": 12
+    },
+    {
+      "id": "ss09",
+      "code": "PH09",
+      "name": "Hành chính - nhân sự",
+      "short": "Hành chính - nhân sự",
+      "desc": "Tổ chức, hồ sơ, chấm công, lương, BHXH, tuyển dụng, văn thư và kế hoạch định kỳ.",
+      "modules": [
+        "MOD02"
+      ],
+      "cover": "assets/subsystems/ss09.jpg",
+      "featureCount": 24
+    },
+    {
+      "id": "ss10",
+      "code": "PH10",
+      "name": "Trao đổi nội bộ & họp trực tuyến",
+      "short": "Chat & họp",
+      "desc": "Tin nhắn nội bộ bảo mật và họp trực tuyến tích hợp trong hệ thống.",
+      "modules": [
+        "MOD02"
+      ],
+      "cover": "assets/subsystems/ss10.jpg",
+      "featureCount": 2
+    },
+    {
+      "id": "ss11",
+      "code": "PH11",
+      "name": "Ứng dụng di động",
+      "short": "Mobile apps",
+      "desc": "Ứng dụng di động cho lãnh đạo, nhân viên, kinh doanh và kỹ thuật hiện trường.",
+      "modules": [
+        "MOD01",
+        "MOD02",
+        "MOD05",
+        "MOD08"
+      ],
+      "cover": "assets/subsystems/ss11.jpg",
+      "featureCount": 4
+    },
+    {
+      "id": "ss12",
+      "code": "PH12",
+      "name": "Dashboard điều hành & phân tích",
+      "short": "Dashboard & BI",
+      "desc": "Dashboard 360°, bản đồ điều hành, báo cáo quản trị và phân tích thông minh.",
+      "modules": [
+        "MOD01"
+      ],
+      "cover": "assets/subsystems/ss12.jpg",
+      "featureCount": 12
+    },
+    {
+      "id": "ss13",
+      "code": "PH13",
+      "name": "Nền tảng: phân quyền, quy trình, tích hợp, bảo mật",
+      "short": "Nền tảng lõi",
+      "desc": "Phân quyền, quy trình duyệt, tích hợp phần cứng, bảo mật và kho dữ liệu dùng chung.",
+      "modules": [
+        "MOD01",
+        "MOD08",
+        "MOD09"
+      ],
+      "cover": "assets/subsystems/ss13.jpg",
+      "featureCount": 6
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod01",
+      "code": "MOD01",
+      "name": "Dashboard phân tích",
+      "tagline": "Toàn cảnh điều hành 360°",
+      "desc": "Dashboard điều hành, bản đồ vị trí - màn hình, báo cáo quản trị, dự báo & cảnh báo, dashboard di động cho lãnh đạo.",
+      "highlight": false,
+      "featureCount": 14,
+      "benefits": [
+        "Nhìn toàn cảnh tài chính & vận hành",
+        "Drill-down theo quyền",
+        "Dự báo & cảnh báo thông minh"
+      ],
+      "cover": "assets/modules/mod01.jpg",
+      "icon": "assets/modules/mod01-icon.png",
+      "subsystemCount": 3,
+      "subsystems": [
+        {
+          "id": "mod01-ss11",
+          "subsystemId": "ss11",
+          "code": "PH11",
+          "name": "Ứng dụng di động",
+          "short": "Mobile apps",
+          "desc": "Ứng dụng di động cho lãnh đạo, nhân viên, kinh doanh và kỹ thuật hiện trường.",
+          "cover": "assets/subsystems/ss11.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod01-13",
+              "code": "MOD01.13",
+              "name": "Dashboard rút gọn & phê duyệt nhanh cho lãnh đạo trên điện thoại",
+              "group": "Di động",
+              "description": "Doanh thu, độ phủ, cảnh báo thiết bị, duyệt nhanh trên iOS/Android",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-13.jpg",
+              "gallery": [
+                "assets/features/mod01-13-2.jpg",
+                "assets/features/mod01-13-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod01-ss12",
+          "subsystemId": "ss12",
+          "code": "PH12",
+          "name": "Dashboard điều hành & phân tích",
+          "short": "Dashboard & BI",
+          "desc": "Dashboard 360°, bản đồ điều hành, báo cáo quản trị và phân tích thông minh.",
+          "cover": "assets/subsystems/ss12.jpg",
+          "featureCount": 12,
+          "features": [
+            {
+              "id": "mod01-01",
+              "code": "MOD01.01",
+              "name": "Dashboard CEO: doanh thu, chi phí, lợi nhuận, dòng tiền",
+              "group": "Dashboard điều hành 360°",
+              "description": "Toàn cảnh tài chính trên một màn hình; so sánh kỳ, cùng kỳ năm trước",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-01.jpg",
+              "gallery": [
+                "assets/features/mod01-01-2.jpg",
+                "assets/features/mod01-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-02",
+              "code": "MOD01.02",
+              "name": "Chỉ số vận hành DOOH: độ phủ slot, thời lượng trống, khán giả",
+              "group": "Dashboard điều hành 360°",
+              "description": "Tổng hợp fill rate, giây trống, lượt hiển thị theo màn hình/khu vực",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-02.jpg",
+              "gallery": [
+                "assets/features/mod01-02-2.jpg",
+                "assets/features/mod01-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-03",
+              "code": "MOD01.03",
+              "name": "Tình trạng thiết bị & vận hành",
+              "group": "Dashboard điều hành 360°",
+              "description": "Số màn hình online/offline, sự cố mở, uptime, MTTR toàn mạng lưới",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-03.jpg",
+              "gallery": [
+                "assets/features/mod01-03-2.jpg",
+                "assets/features/mod01-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-04",
+              "code": "MOD01.04",
+              "name": "Dashboard theo vai trò (Kinh doanh / Nhân sự / Dự án)",
+              "group": "Dashboard điều hành 360°",
+              "description": "Mỗi vai trò thấy bộ chỉ số riêng theo phạm vi dữ liệu được phân quyền",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-04.jpg",
+              "gallery": [
+                "assets/features/mod01-04-2.jpg",
+                "assets/features/mod01-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-05",
+              "code": "MOD01.05",
+              "name": "KPI realtime & drill-down đa cấp",
+              "group": "Dashboard điều hành 360°",
+              "description": "Bấm vào chỉ số để đi sâu Công ty → Chi nhánh → Phòng ban → Nhân viên / Vị trí",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-05.jpg",
+              "gallery": [
+                "assets/features/mod01-05-2.jpg",
+                "assets/features/mod01-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-06",
+              "code": "MOD01.06",
+              "name": "Map Dashboard vị trí - màn hình",
+              "group": "Bản đồ điều hành",
+              "description": "Bản đồ GPS hiển thị trạng thái màn hình, độ phủ slot, doanh thu theo từng điểm",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-06.jpg",
+              "gallery": [
+                "assets/features/mod01-06-2.jpg",
+                "assets/features/mod01-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-07",
+              "code": "MOD01.07",
+              "name": "Thư viện báo cáo quản trị chuẩn",
+              "group": "Báo cáo quản trị",
+              "description": "Bộ báo cáo dựng sẵn: kinh doanh, nhân sự, tài chính, vận hành, thiết bị",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-07.jpg",
+              "gallery": [
+                "assets/features/mod01-07-2.jpg",
+                "assets/features/mod01-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-08",
+              "code": "MOD01.08",
+              "name": "Xuất PDF/Excel & lịch gửi báo cáo tự động",
+              "group": "Báo cáo quản trị",
+              "description": "Đặt lịch gửi báo cáo qua Email/Zalo OA theo ngày/tuần/tháng",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-08.jpg",
+              "gallery": [
+                "assets/features/mod01-08-2.jpg",
+                "assets/features/mod01-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-09",
+              "code": "MOD01.09",
+              "name": "Trợ lý AI hỏi đáp dữ liệu",
+              "group": "Phân tích thông minh",
+              "description": "Hỏi bằng tiếng Việt tự nhiên, trả lời bằng số liệu & biểu đồ theo đúng quyền truy cập",
+              "priority": "Should Have",
+              "image": "assets/features/mod01-09.jpg",
+              "gallery": [
+                "assets/features/mod01-09-2.jpg",
+                "assets/features/mod01-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-10",
+              "code": "MOD01.10",
+              "name": "Dự báo & cảnh báo thông minh",
+              "group": "Phân tích thông minh",
+              "description": "Dự báo doanh thu, dòng tiền, độ phủ slot; cảnh báo khi chỉ số lệch ngưỡng",
+              "priority": "Should Have",
+              "image": "assets/features/mod01-10.jpg",
+              "gallery": [
+                "assets/features/mod01-10-2.jpg",
+                "assets/features/mod01-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-11",
+              "code": "MOD01.11",
+              "name": "Tùy biến dashboard: widget kéo thả, report builder",
+              "group": "Tùy biến",
+              "description": "Người dùng tự tạo báo cáo/biểu đồ, lưu bố cục, ghim chỉ số",
+              "priority": "Should Have",
+              "image": "assets/features/mod01-11.jpg",
+              "gallery": [
+                "assets/features/mod01-11-2.jpg",
+                "assets/features/mod01-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod01-12",
+              "code": "MOD01.12",
+              "name": "Chia sẻ dashboard theo phân quyền",
+              "group": "Tùy biến",
+              "description": "Chia sẻ / nhúng dashboard cho nhóm, khách hàng với phạm vi dữ liệu kiểm soát",
+              "priority": "Could Have",
+              "image": "assets/features/mod01-12.jpg",
+              "gallery": [
+                "assets/features/mod01-12-2.jpg",
+                "assets/features/mod01-12-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod01-ss13",
+          "subsystemId": "ss13",
+          "code": "PH13",
+          "name": "Nền tảng: phân quyền, quy trình, tích hợp, bảo mật",
+          "short": "Nền tảng lõi",
+          "desc": "Phân quyền, quy trình duyệt, tích hợp phần cứng, bảo mật và kho dữ liệu dùng chung.",
+          "cover": "assets/subsystems/ss13.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod01-14",
+              "code": "MOD01.14",
+              "name": "Kho dữ liệu tổng hợp (ETL đa module)",
+              "group": "Nền tảng dữ liệu",
+              "description": "Đồng bộ dữ liệu các module về kho phân tích, làm mới định kỳ, không ảnh hưởng hệ thống nghiệp vụ",
+              "priority": "Must Have",
+              "image": "assets/features/mod01-14.jpg",
+              "gallery": [
+                "assets/features/mod01-14-2.jpg",
+                "assets/features/mod01-14-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod02",
+      "code": "MOD02",
+      "name": "Quản lý nhân sự",
+      "tagline": "Con người & vận hành nội bộ",
+      "desc": "Tổ chức, hồ sơ, chấm công đa kênh, nghỉ phép, lương - BHXH - TNCN, KPI, tuyển dụng, văn thư, chat & họp, app nhân viên.",
+      "highlight": false,
+      "featureCount": 27,
+      "benefits": [
+        "Chấm công đa kênh",
+        "Lương liên thông hoa hồng",
+        "Chat & họp nội bộ"
+      ],
+      "cover": "assets/modules/mod02.jpg",
+      "icon": "assets/modules/mod02-icon.png",
+      "subsystemCount": 3,
+      "subsystems": [
+        {
+          "id": "mod02-ss09",
+          "subsystemId": "ss09",
+          "code": "PH09",
+          "name": "Hành chính - nhân sự",
+          "short": "Hành chính - nhân sự",
+          "desc": "Tổ chức, hồ sơ, chấm công, lương, BHXH, tuyển dụng, văn thư và kế hoạch định kỳ.",
+          "cover": "assets/subsystems/ss09.jpg",
+          "featureCount": 24,
+          "features": [
+            {
+              "id": "mod02-01",
+              "code": "MOD02.01",
+              "name": "Cơ cấu tổ chức đa cấp & sơ đồ tổ chức",
+              "group": "Tổ chức",
+              "description": "Công ty → Chi nhánh → Khối → Phòng ban → Nhóm; xem/xuất Org Chart dạng cây",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-01.jpg",
+              "gallery": [
+                "assets/features/mod02-01-2.jpg",
+                "assets/features/mod02-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-02",
+              "code": "MOD02.02",
+              "name": "Đồng bộ dữ liệu tổ chức",
+              "group": "Tổ chức",
+              "description": "Đồng bộ tài khoản và tránh nhập liệu hai lần",
+              "priority": "Could Have",
+              "image": "assets/features/mod02-02.jpg",
+              "gallery": [
+                "assets/features/mod02-02-2.jpg",
+                "assets/features/mod02-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-03",
+              "code": "MOD02.03",
+              "name": "Luân chuyển, bổ nhiệm nhân sự",
+              "group": "Tổ chức",
+              "description": "Quy trình đề xuất - phê duyệt luân chuyển, lưu lịch sử công tác",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-03.jpg",
+              "gallery": [
+                "assets/features/mod02-03-2.jpg",
+                "assets/features/mod02-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-04",
+              "code": "MOD02.04",
+              "name": "Hồ sơ nhân viên toàn diện, thẻ nhân viên, giấy xác nhận",
+              "group": "Hồ sơ nhân sự",
+              "description": "Thông tin cá nhân, học vấn, kinh nghiệm, tài liệu đính kèm, lịch sử thay đổi",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-04.jpg",
+              "gallery": [
+                "assets/features/mod02-04-2.jpg",
+                "assets/features/mod02-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-05",
+              "code": "MOD02.05",
+              "name": "Hợp đồng lao động điện tử",
+              "group": "Hồ sơ nhân sự",
+              "description": "Mẫu hợp đồng, phụ lục, ký số, cảnh báo hết hạn hợp đồng",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-05.jpg",
+              "gallery": [
+                "assets/features/mod02-05-2.jpg",
+                "assets/features/mod02-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-06",
+              "code": "MOD02.06",
+              "name": "Khen thưởng, kỷ luật, tăng/giảm lương",
+              "group": "Hồ sơ nhân sự",
+              "description": "Quyết định, lịch sử, liên thông sang bảng lương",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-06.jpg",
+              "gallery": [
+                "assets/features/mod02-06-2.jpg",
+                "assets/features/mod02-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-07",
+              "code": "MOD02.07",
+              "name": "Kết nối máy chấm công (SDK)",
+              "group": "Chấm công",
+              "description": "Đồng bộ log từ máy chấm công vân tay/FaceID",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-07.jpg",
+              "gallery": [
+                "assets/features/mod02-07-2.jpg",
+                "assets/features/mod02-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-08",
+              "code": "MOD02.08",
+              "name": "Chấm công trên điện thoại GPS / Wi-Fi / QR",
+              "group": "Chấm công",
+              "description": "Chấm công di động có kiểm tra vị trí, Wi-Fi, mã QR, ảnh selfie",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-08.jpg",
+              "gallery": [
+                "assets/features/mod02-08-2.jpg",
+                "assets/features/mod02-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-09",
+              "code": "MOD02.09",
+              "name": "Ca làm việc linh hoạt",
+              "group": "Chấm công",
+              "description": "Ca cố định, ca xoay, ca gãy, ca đêm; phân ca theo nhóm",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-09.jpg",
+              "gallery": [
+                "assets/features/mod02-09-2.jpg",
+                "assets/features/mod02-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-10",
+              "code": "MOD02.10",
+              "name": "Bảng công tổng hợp tự động & giải trình",
+              "group": "Chấm công",
+              "description": "Tổng hợp công, OT, đi muộn về sớm; nhân viên giải trình - quản lý duyệt",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-10.jpg",
+              "gallery": [
+                "assets/features/mod02-10-2.jpg",
+                "assets/features/mod02-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-11",
+              "code": "MOD02.11",
+              "name": "Loại phép, quỹ phép & đơn từ online",
+              "group": "Nghỉ phép",
+              "description": "Phép năm, thai sản, kết hôn, ứng phép; đơn nghỉ/đi muộn duyệt đa cấp; đồng bộ lịch nghỉ",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-11.jpg",
+              "gallery": [
+                "assets/features/mod02-11-2.jpg",
+                "assets/features/mod02-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-12",
+              "code": "MOD02.12",
+              "name": "Cấu trúc lương & công thức tính linh hoạt",
+              "group": "Lương & chế độ",
+              "description": "Thành phần lương, phụ cấp, công thức cấu hình được không cần lập trình",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-12.jpg",
+              "gallery": [
+                "assets/features/mod02-12-2.jpg",
+                "assets/features/mod02-12-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-13",
+              "code": "MOD02.13",
+              "name": "Tính lương tự động, liên thông hoa hồng kinh doanh",
+              "group": "Lương & chế độ",
+              "description": "Chạy bảng lương, duyệt đa cấp, file chuyển khoản ngân hàng",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-13.jpg",
+              "gallery": [
+                "assets/features/mod02-13-2.jpg",
+                "assets/features/mod02-13-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-14",
+              "code": "MOD02.14",
+              "name": "Phiếu lương điện tử & tạm ứng",
+              "group": "Lương & chế độ",
+              "description": "Gửi payslip bảo mật qua app/email, theo dõi tạm ứng lương",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-14.jpg",
+              "gallery": [
+                "assets/features/mod02-14-2.jpg",
+                "assets/features/mod02-14-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-15",
+              "code": "MOD02.15",
+              "name": "Bảo hiểm xã hội (BHXH)",
+              "group": "Lương & chế độ",
+              "description": "Hồ sơ BHXH, tỷ lệ đóng, khấu trừ trên phiếu lương, biến động tăng/giảm lao động",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-15.jpg",
+              "gallery": [
+                "assets/features/mod02-15-2.jpg",
+                "assets/features/mod02-15-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-16",
+              "code": "MOD02.16",
+              "name": "Thuế TNCN: người phụ thuộc, giảm trừ, biểu lũy tiến",
+              "group": "Lương & chế độ",
+              "description": "Khai báo & duyệt NPT, giảm trừ gia cảnh, tính thuế TNCN trên phiếu lương",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-16.jpg",
+              "gallery": [
+                "assets/features/mod02-16-2.jpg",
+                "assets/features/mod02-16-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-17",
+              "code": "MOD02.17",
+              "name": "Đánh giá nhân sự & KPI",
+              "group": "Phát triển nhân sự",
+              "description": "Bộ KPI/OKR, chu kỳ đánh giá, tự đánh giá - quản lý đánh giá, xếp loại",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-17.jpg",
+              "gallery": [
+                "assets/features/mod02-17-2.jpg",
+                "assets/features/mod02-17-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-18",
+              "code": "MOD02.18",
+              "name": "Tuyển dụng & onboarding",
+              "group": "Phát triển nhân sự",
+              "description": "Nhu cầu tuyển, hồ sơ ứng viên, vòng phỏng vấn, chuyển thành nhân viên",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-18.jpg",
+              "gallery": [
+                "assets/features/mod02-18-2.jpg",
+                "assets/features/mod02-18-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-19",
+              "code": "MOD02.19",
+              "name": "Văn bản, đề xuất, lịch công tác",
+              "group": "Hành chính",
+              "description": "Đề xuất, công văn, lịch công tác ngoài văn phòng có phê duyệt",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-19.jpg",
+              "gallery": [
+                "assets/features/mod02-19-2.jpg",
+                "assets/features/mod02-19-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-20",
+              "code": "MOD02.20",
+              "name": "Văn thư: văn bản đi/đến, sổ văn bản, cấp số",
+              "group": "Hành chính",
+              "description": "Nháp → duyệt → cấp số → ban hành; đăng ký văn bản đến, phân phối, số chừa",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-20.jpg",
+              "gallery": [
+                "assets/features/mod02-20-2.jpg",
+                "assets/features/mod02-20-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-21",
+              "code": "MOD02.21",
+              "name": "Thư viện tài liệu, quy chế nội bộ",
+              "group": "Hành chính",
+              "description": "Ban hành quy chế, phân quyền đọc theo đối tượng, theo dõi phiên bản",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-21.jpg",
+              "gallery": [
+                "assets/features/mod02-21-2.jpg",
+                "assets/features/mod02-21-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-22",
+              "code": "MOD02.22",
+              "name": "Nhật ký công việc ngày & kế hoạch tuần",
+              "group": "Kế hoạch & báo cáo",
+              "description": "Việc đã làm, blocker, kế hoạch; đăng ký lịch tuần, duyệt và công bố",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-22.jpg",
+              "gallery": [
+                "assets/features/mod02-22-2.jpg",
+                "assets/features/mod02-22-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-23",
+              "code": "MOD02.23",
+              "name": "Báo cáo tháng/quý/năm & theo dõi thực hiện kế hoạch",
+              "group": "Kế hoạch & báo cáo",
+              "description": "Đối chiếu kế hoạch - thực hiện, cảnh báo chậm tiến độ, xuất Excel/PDF",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-23.jpg",
+              "gallery": [
+                "assets/features/mod02-23-2.jpg",
+                "assets/features/mod02-23-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-24",
+              "code": "MOD02.24",
+              "name": "Gắn kết nhân viên",
+              "group": "Gắn kết",
+              "description": "Thông báo nội bộ, sinh nhật, khảo sát, hộp thư góp ý",
+              "priority": "Could Have",
+              "image": "assets/features/mod02-24.jpg",
+              "gallery": [
+                "assets/features/mod02-24-2.jpg",
+                "assets/features/mod02-24-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod02-ss10",
+          "subsystemId": "ss10",
+          "code": "PH10",
+          "name": "Trao đổi nội bộ & họp trực tuyến",
+          "short": "Chat & họp",
+          "desc": "Tin nhắn nội bộ bảo mật và họp trực tuyến tích hợp trong hệ thống.",
+          "cover": "assets/subsystems/ss10.jpg",
+          "featureCount": 2,
+          "features": [
+            {
+              "id": "mod02-25",
+              "code": "MOD02.25",
+              "name": "Tin nhắn nội bộ bảo mật",
+              "group": "Trao đổi nội bộ",
+              "description": "Chat 1-1, nhóm, kênh phòng ban; phòng mã hóa đầu cuối; tạo task/lịch họp từ tin nhắn",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-25.jpg",
+              "gallery": [
+                "assets/features/mod02-25-2.jpg",
+                "assets/features/mod02-25-3.jpg"
+              ]
+            },
+            {
+              "id": "mod02-26",
+              "code": "MOD02.26",
+              "name": "Họp trực tuyến",
+              "group": "Trao đổi nội bộ",
+              "description": "Âm thanh, video, chia sẻ màn hình, phòng chờ, ghi hình, biên bản họp",
+              "priority": "Should Have",
+              "image": "assets/features/mod02-26.jpg",
+              "gallery": [
+                "assets/features/mod02-26-2.jpg",
+                "assets/features/mod02-26-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod02-ss11",
+          "subsystemId": "ss11",
+          "code": "PH11",
+          "name": "Ứng dụng di động",
+          "short": "Mobile apps",
+          "desc": "Ứng dụng di động cho lãnh đạo, nhân viên, kinh doanh và kỹ thuật hiện trường.",
+          "cover": "assets/subsystems/ss11.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod02-27",
+              "code": "MOD02.27",
+              "name": "Ứng dụng iOS/Android cho nhân viên",
+              "group": "Di động",
+              "description": "Công việc, đơn từ, bảng công, phiếu lương, chat, thông báo đẩy",
+              "priority": "Must Have",
+              "image": "assets/features/mod02-27.jpg",
+              "gallery": [
+                "assets/features/mod02-27-2.jpg",
+                "assets/features/mod02-27-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod03",
+      "code": "MOD03",
+      "name": "Quản lý tài chính - kế toán",
+      "tagline": "Tiền & sổ sách minh bạch",
+      "desc": "Kế toán bán hàng, công nợ, tồn kho, thu chi - ngân hàng, hóa đơn điện tử, thuế, TSCĐ, BCTC, đối soát biên lợi nhuận.",
+      "highlight": false,
+      "featureCount": 15,
+      "benefits": [
+        "Đối soát doanh thu theo chiến dịch",
+        "Công nợ & dòng tiền",
+        "BCTC chuẩn VAS"
+      ],
+      "cover": "assets/modules/mod03.jpg",
+      "icon": "assets/modules/mod03-icon.png",
+      "subsystemCount": 2,
+      "subsystems": [
+        {
+          "id": "mod03-ss01",
+          "subsystemId": "ss01",
+          "code": "PH01",
+          "name": "Quản trị tài nguyên, vị trí & hiệu quả đầu tư",
+          "short": "Tài nguyên & vị trí",
+          "desc": "Quản lý vị trí quảng cáo, màn hình LED và hiệu quả đầu tư CAPEX/OPEX.",
+          "cover": "assets/subsystems/ss01.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod03-13",
+              "code": "MOD03.13",
+              "name": "Giá thành & lợi nhuận theo vị trí / màn hình",
+              "group": "Quản trị tài chính",
+              "description": "Tập hợp chi phí điện, thuê, bảo trì, mạng và doanh thu đến từng vị trí",
+              "priority": "Should Have",
+              "image": "assets/features/mod03-13.jpg",
+              "gallery": [
+                "assets/features/mod03-13-2.jpg",
+                "assets/features/mod03-13-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod03-ss06",
+          "subsystemId": "ss06",
+          "code": "PH06",
+          "name": "Đối soát, nghiệm thu & cổng khách hàng",
+          "short": "Đối soát & portal",
+          "desc": "Proof of Play/Display, phát bù, nghiệm thu và cổng khách hàng tự phục vụ.",
+          "cover": "assets/subsystems/ss06.jpg",
+          "featureCount": 14,
+          "features": [
+            {
+              "id": "mod03-01",
+              "code": "MOD03.01",
+              "name": "Hệ thống tài khoản & danh mục (VAS - TT200/TT133)",
+              "group": "Thiết lập kế toán",
+              "description": "Hệ thống tài khoản, đối tượng, khoản mục chi phí, trung tâm chi phí",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-01.jpg",
+              "gallery": [
+                "assets/features/mod03-01-2.jpg",
+                "assets/features/mod03-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-02",
+              "code": "MOD03.02",
+              "name": "Kế toán bán hàng & ghi nhận doanh thu",
+              "group": "Kế toán bán hàng",
+              "description": "Doanh thu, hóa đơn, doanh số theo hợp đồng/chiến dịch trên sổ kế toán",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-02.jpg",
+              "gallery": [
+                "assets/features/mod03-02-2.jpg",
+                "assets/features/mod03-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-03",
+              "code": "MOD03.03",
+              "name": "Công nợ phải thu khách hàng",
+              "group": "Công nợ",
+              "description": "Sổ công nợ, đối trừ thanh toán, tuổi nợ, nhắc nợ tự động",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-03.jpg",
+              "gallery": [
+                "assets/features/mod03-03-2.jpg",
+                "assets/features/mod03-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-04",
+              "code": "MOD03.04",
+              "name": "Công nợ phải trả nhà cung cấp",
+              "group": "Công nợ",
+              "description": "Theo dõi theo PO/hóa đơn, lịch thanh toán, đề nghị thanh toán",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-04.jpg",
+              "gallery": [
+                "assets/features/mod03-04-2.jpg",
+                "assets/features/mod03-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-05",
+              "code": "MOD03.05",
+              "name": "Kế toán tồn kho & giá vốn",
+              "group": "Kế toán kho",
+              "description": "Hạch toán nhập - xuất - tồn, giá vốn, đối chiếu kho vật tư với sổ kế toán",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-05.jpg",
+              "gallery": [
+                "assets/features/mod03-05-2.jpg",
+                "assets/features/mod03-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-06",
+              "code": "MOD03.06",
+              "name": "Bút toán & sổ nhật ký chung, sổ cái",
+              "group": "Kế toán tổng hợp",
+              "description": "Bút toán tự động từ các module, bút toán thủ công, sổ chi tiết",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-06.jpg",
+              "gallery": [
+                "assets/features/mod03-06-2.jpg",
+                "assets/features/mod03-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-07",
+              "code": "MOD03.07",
+              "name": "Khóa sổ & kết chuyển cuối kỳ",
+              "group": "Kế toán tổng hợp",
+              "description": "Khóa kỳ kế toán, kết chuyển lãi lỗ, phân bổ chi phí trả trước",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-07.jpg",
+              "gallery": [
+                "assets/features/mod03-07-2.jpg",
+                "assets/features/mod03-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-08",
+              "code": "MOD03.08",
+              "name": "Thu - chi tiền mặt, ngân hàng & đối soát sao kê",
+              "group": "Tiền & ngân hàng",
+              "description": "Phiếu thu/chi, ủy nhiệm chi; nhập sao kê / API ngân hàng, tự khớp chứng từ",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-08.jpg",
+              "gallery": [
+                "assets/features/mod03-08-2.jpg",
+                "assets/features/mod03-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-09",
+              "code": "MOD03.09",
+              "name": "Hóa đơn điện tử",
+              "group": "Hóa đơn & thuế",
+              "description": "Phát hành, điều chỉnh, thay thế hóa đơn qua nhà cung cấp HĐĐT; nhận hóa đơn đầu vào",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-09.jpg",
+              "gallery": [
+                "assets/features/mod03-09-2.jpg",
+                "assets/features/mod03-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-10",
+              "code": "MOD03.10",
+              "name": "Thuế GTGT, TNDN & báo cáo thuế",
+              "group": "Hóa đơn & thuế",
+              "description": "Bảng kê, tờ khai thuế xuất XML theo chuẩn HTKK",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-10.jpg",
+              "gallery": [
+                "assets/features/mod03-10-2.jpg",
+                "assets/features/mod03-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-11",
+              "code": "MOD03.11",
+              "name": "Tài sản cố định, CCDC & khấu hao",
+              "group": "Tài sản",
+              "description": "Ghi tăng/giảm, khấu hao tự động theo phương pháp, phân bổ CCDC",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-11.jpg",
+              "gallery": [
+                "assets/features/mod03-11-2.jpg",
+                "assets/features/mod03-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-12",
+              "code": "MOD03.12",
+              "name": "Đối soát doanh thu, công nợ & biên lợi nhuận",
+              "group": "Quản trị tài chính",
+              "description": "Đối soát theo hợp đồng/chiến dịch; biên lợi nhuận theo khách hàng, vị trí, khu vực",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-12.jpg",
+              "gallery": [
+                "assets/features/mod03-12-2.jpg",
+                "assets/features/mod03-12-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-14",
+              "code": "MOD03.14",
+              "name": "Ngân sách, duyệt chi đa cấp & dự báo dòng tiền",
+              "group": "Quản trị tài chính",
+              "description": "Ngân sách theo phòng ban/khoản mục, kiểm soát vượt ngân sách, dự báo thu - chi",
+              "priority": "Should Have",
+              "image": "assets/features/mod03-14.jpg",
+              "gallery": [
+                "assets/features/mod03-14-2.jpg",
+                "assets/features/mod03-14-3.jpg"
+              ]
+            },
+            {
+              "id": "mod03-15",
+              "code": "MOD03.15",
+              "name": "Báo cáo tài chính (BCĐKT, KQKD, LCTT, Thuyết minh)",
+              "group": "Báo cáo",
+              "description": "Lập BCTC theo chuẩn VAS, so sánh kỳ, xuất Excel/PDF",
+              "priority": "Must Have",
+              "image": "assets/features/mod03-15.jpg",
+              "gallery": [
+                "assets/features/mod03-15-2.jpg",
+                "assets/features/mod03-15-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod04",
+      "code": "MOD04",
+      "name": "Quản lý dự án",
+      "tagline": "Dự án & công việc realtime",
+      "desc": "Dự án, ngân sách - rủi ro, task, Kanban, Gantt, Calendar, time tracking, phê duyệt & nghiệm thu.",
+      "highlight": false,
+      "featureCount": 12,
+      "benefits": [
+        "Kanban & Gantt realtime",
+        "Ngân sách - rủi ro",
+        "Nghiệm thu đa cấp"
+      ],
+      "cover": "assets/modules/mod04.jpg",
+      "icon": "assets/modules/mod04-icon.png",
+      "subsystemCount": 1,
+      "subsystems": [
+        {
+          "id": "mod04-ss08",
+          "subsystemId": "ss08",
+          "code": "PH08",
+          "name": "Công việc & dự án",
+          "short": "Công việc & dự án",
+          "desc": "Quản lý dự án, task, Kanban, Gantt, time tracking và nghiệm thu công việc.",
+          "cover": "assets/subsystems/ss08.jpg",
+          "featureCount": 12,
+          "features": [
+            {
+              "id": "mod04-01",
+              "code": "MOD04.01",
+              "name": "Tạo & cấu hình dự án, template dự án",
+              "group": "Dự án",
+              "description": "Thông tin dự án, giai đoạn, thành viên theo vai trò, mẫu dự án tái sử dụng",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-01.jpg",
+              "gallery": [
+                "assets/features/mod04-01-2.jpg",
+                "assets/features/mod04-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-02",
+              "code": "MOD04.02",
+              "name": "Ngân sách & chi phí thực tế dự án",
+              "group": "Dự án",
+              "description": "Dự toán - thực chi, cảnh báo vượt ngân sách, liên thông kế toán",
+              "priority": "Should Have",
+              "image": "assets/features/mod04-02.jpg",
+              "gallery": [
+                "assets/features/mod04-02-2.jpg",
+                "assets/features/mod04-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-03",
+              "code": "MOD04.03",
+              "name": "Quản lý rủi ro dự án",
+              "group": "Dự án",
+              "description": "Sổ rủi ro, mức độ, biện pháp, người phụ trách",
+              "priority": "Should Have",
+              "image": "assets/features/mod04-03.jpg",
+              "gallery": [
+                "assets/features/mod04-03-2.jpg",
+                "assets/features/mod04-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-04",
+              "code": "MOD04.04",
+              "name": "Task đầy đủ thuộc tính, multi-assignee, sub-task",
+              "group": "Công việc",
+              "description": "Ưu tiên, nhãn, checklist, nhiều người thực hiện, công việc con",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-04.jpg",
+              "gallery": [
+                "assets/features/mod04-04-2.jpg",
+                "assets/features/mod04-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-05",
+              "code": "MOD04.05",
+              "name": "Deadline & cảnh báo tự động",
+              "group": "Công việc",
+              "description": "Nhắc hạn, cảnh báo trễ hạn qua app/email/Zalo",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-05.jpg",
+              "gallery": [
+                "assets/features/mod04-05-2.jpg",
+                "assets/features/mod04-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-06",
+              "code": "MOD04.06",
+              "name": "Time tracking",
+              "group": "Công việc",
+              "description": "Bấm giờ thực hiện, timesheet, so sánh ước lượng - thực tế",
+              "priority": "Should Have",
+              "image": "assets/features/mod04-06.jpg",
+              "gallery": [
+                "assets/features/mod04-06-2.jpg",
+                "assets/features/mod04-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-07",
+              "code": "MOD04.07",
+              "name": "Bình luận, @mention, đính kèm",
+              "group": "Công việc",
+              "description": "Trao đổi theo task, nhắc tên, đính kèm file, lịch sử hoạt động",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-07.jpg",
+              "gallery": [
+                "assets/features/mod04-07-2.jpg",
+                "assets/features/mod04-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-08",
+              "code": "MOD04.08",
+              "name": "Kanban Board kéo thả realtime",
+              "group": "Chế độ xem",
+              "description": "Bảng Kanban cập nhật realtime nhiều người cùng lúc",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-08.jpg",
+              "gallery": [
+                "assets/features/mod04-08-2.jpg",
+                "assets/features/mod04-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-09",
+              "code": "MOD04.09",
+              "name": "Gantt Chart tương tác",
+              "group": "Chế độ xem",
+              "description": "Kéo thả timeline, phụ thuộc công việc, đường găng",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-09.jpg",
+              "gallery": [
+                "assets/features/mod04-09-2.jpg",
+                "assets/features/mod04-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-10",
+              "code": "MOD04.10",
+              "name": "Lịch công việc & bộ lọc nâng cao",
+              "group": "Chế độ xem",
+              "description": "Calendar ngày/tuần/tháng, saved filter",
+              "priority": "Should Have",
+              "image": "assets/features/mod04-10.jpg",
+              "gallery": [
+                "assets/features/mod04-10-2.jpg",
+                "assets/features/mod04-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-11",
+              "code": "MOD04.11",
+              "name": "Workflow phê duyệt & nghiệm thu đa cấp",
+              "group": "Nghiệm thu",
+              "description": "Gửi nghiệm thu, duyệt/từ chối, đánh giá sao chất lượng",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-11.jpg",
+              "gallery": [
+                "assets/features/mod04-11-2.jpg",
+                "assets/features/mod04-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod04-12",
+              "code": "MOD04.12",
+              "name": "Dashboard tiến độ dự án realtime",
+              "group": "Báo cáo",
+              "description": "% hoàn thành, burndown, tải nhân sự, công việc trễ",
+              "priority": "Must Have",
+              "image": "assets/features/mod04-12.jpg",
+              "gallery": [
+                "assets/features/mod04-12-2.jpg",
+                "assets/features/mod04-12-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod05",
+      "code": "MOD05",
+      "name": "Quản lý bán hàng",
+      "tagline": "CRM đến hợp đồng DOOH",
+      "desc": "CRM, pipeline, media planning, bảng giá, báo giá, hợp đồng, ký số, bảo hộ khách/vị trí, hoa hồng, CSKH, app kinh doanh.",
+      "highlight": false,
+      "featureCount": 23,
+      "benefits": [
+        "Media planning thông minh",
+        "Bảo hộ khách & vị trí",
+        "App bán hàng hiện trường"
+      ],
+      "cover": "assets/modules/mod05.jpg",
+      "icon": "assets/modules/mod05-icon.png",
+      "subsystemCount": 4,
+      "subsystems": [
+        {
+          "id": "mod05-ss01",
+          "subsystemId": "ss01",
+          "code": "PH01",
+          "name": "Quản trị tài nguyên, vị trí & hiệu quả đầu tư",
+          "short": "Tài nguyên & vị trí",
+          "desc": "Quản lý vị trí quảng cáo, màn hình LED và hiệu quả đầu tư CAPEX/OPEX.",
+          "cover": "assets/subsystems/ss01.jpg",
+          "featureCount": 2,
+          "features": [
+            {
+              "id": "mod05-06",
+              "code": "MOD05.06",
+              "name": "Đăng ký bảo hộ vị trí bảng quảng cáo",
+              "group": "Vị trí",
+              "description": "Khóa trùng trong thời hạn, gia hạn/giải phóng, duyệt và cảnh báo xung đột",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-06.jpg",
+              "gallery": [
+                "assets/features/mod05-06-2.jpg",
+                "assets/features/mod05-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-07",
+              "code": "MOD05.07",
+              "name": "Thư viện file chào sản phẩm",
+              "group": "Vị trí",
+              "description": "File chào theo sản phẩm/vị trí, phiên bản, chỉ dùng bản đã duyệt",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-07.jpg",
+              "gallery": [
+                "assets/features/mod05-07-2.jpg",
+                "assets/features/mod05-07-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod05-ss02",
+          "subsystemId": "ss02",
+          "code": "PH02",
+          "name": "Tồn kho slot, độ phủ & thời lượng trống",
+          "short": "Tồn kho slot",
+          "desc": "Theo dõi slot trống/đã bán, fill rate và thời lượng phát còn trống theo màn hình.",
+          "cover": "assets/subsystems/ss02.jpg",
+          "featureCount": 2,
+          "features": [
+            {
+              "id": "mod05-11",
+              "code": "MOD05.11",
+              "name": "Bảng giá đa chiều, giá theo kênh & theo khán giả",
+              "group": "Bảng giá",
+              "description": "Theo vị trí, khung giờ, thời lượng, mùa vụ, kênh bán; gợi ý giá theo lưu lượng thực",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-11.jpg",
+              "gallery": [
+                "assets/features/mod05-11-2.jpg",
+                "assets/features/mod05-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-13",
+              "code": "MOD05.13",
+              "name": "Phân tích",
+              "group": "Bảng giá",
+              "description": "Doanh thu bình quân/slot, % chiết khấu, hiệu quả từng chính sách giá",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-13.jpg",
+              "gallery": [
+                "assets/features/mod05-13-2.jpg",
+                "assets/features/mod05-13-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod05-ss04",
+          "subsystemId": "ss04",
+          "code": "PH04",
+          "name": "Kinh doanh & khách hàng (CRM)",
+          "short": "CRM & bán hàng",
+          "desc": "CRM, pipeline, báo giá, hợp đồng, hoa hồng và chăm sóc khách hàng.",
+          "cover": "assets/subsystems/ss04.jpg",
+          "featureCount": 18,
+          "features": [
+            {
+              "id": "mod05-01",
+              "code": "MOD05.01",
+              "name": "Danh mục khách hàng, đại lý, agency",
+              "group": "Khách hàng",
+              "description": "Phân loại, nguồn khách (Lead Source), kiểm soát trùng lặp",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-01.jpg",
+              "gallery": [
+                "assets/features/mod05-01-2.jpg",
+                "assets/features/mod05-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-02",
+              "code": "MOD05.02",
+              "name": "Người liên hệ & lịch sử tương tác 360°",
+              "group": "Khách hàng",
+              "description": "Nhiều đầu mối, cuộc gọi, email, báo giá, hợp đồng trên một màn hình",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-02.jpg",
+              "gallery": [
+                "assets/features/mod05-02-2.jpg",
+                "assets/features/mod05-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-03",
+              "code": "MOD05.03",
+              "name": "Đăng ký bảo hộ khách hàng / cơ hội",
+              "group": "Khách hàng",
+              "description": "Gán quyền sở hữu tạm thời, thời hạn, chuyển giao, xử lý tranh chấp",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-03.jpg",
+              "gallery": [
+                "assets/features/mod05-03-2.jpg",
+                "assets/features/mod05-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-04",
+              "code": "MOD05.04",
+              "name": "Sales pipeline Kanban & nhắc việc",
+              "group": "Cơ hội",
+              "description": "Tiếp cận → Tư vấn → Báo giá → Đàm phán → Chốt; giao việc, lịch gọi - gặp",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-04.jpg",
+              "gallery": [
+                "assets/features/mod05-04-2.jpg",
+                "assets/features/mod05-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-05",
+              "code": "MOD05.05",
+              "name": "Tỷ lệ chuyển đổi & dự báo doanh thu",
+              "group": "Cơ hội",
+              "description": "Phân tích thắng/thua, doanh thu dự kiến theo xác suất chốt",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-05.jpg",
+              "gallery": [
+                "assets/features/mod05-05-2.jpg",
+                "assets/features/mod05-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-08",
+              "code": "MOD05.08",
+              "name": "Gợi ý vị trí / màn hình theo mục tiêu",
+              "group": "Media planning",
+              "description": "Đề xuất vị trí, khung giờ theo ngân sách, khu vực, tệp khán giả; so sánh phương án",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-08.jpg",
+              "gallery": [
+                "assets/features/mod05-08-2.jpg",
+                "assets/features/mod05-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-09",
+              "code": "MOD05.09",
+              "name": "Xuất hồ sơ đề xuất 1 chạm",
+              "group": "Media planning",
+              "description": "PDF kèm bản đồ, hình ảnh, thông số, lịch phát, giá",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-09.jpg",
+              "gallery": [
+                "assets/features/mod05-09-2.jpg",
+                "assets/features/mod05-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-10",
+              "code": "MOD05.10",
+              "name": "Lập kế hoạch truyền thông",
+              "group": "Media planning",
+              "description": "Đề xuất phương án vị trí và báo giá",
+              "priority": "Could Have",
+              "image": "assets/features/mod05-10.jpg",
+              "gallery": [
+                "assets/features/mod05-10-2.jpg",
+                "assets/features/mod05-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-12",
+              "code": "MOD05.12",
+              "name": "Quản lý chính sách bán hàng",
+              "group": "Bảng giá",
+              "description": "Chính sách giá, chiết khấu, điều kiện thanh toán, hạn mức công nợ; phiên bản & hiệu lực",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-12.jpg",
+              "gallery": [
+                "assets/features/mod05-12-2.jpg",
+                "assets/features/mod05-12-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-14",
+              "code": "MOD05.14",
+              "name": "Báo giá theo mẫu & duyệt giá - biên lợi nhuận",
+              "group": "Báo giá & hợp đồng",
+              "description": "Báo giá từ media plan, nhiều phiên bản; dưới giá sàn/vượt chiết khấu phải duyệt",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-14.jpg",
+              "gallery": [
+                "assets/features/mod05-14-2.jpg",
+                "assets/features/mod05-14-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-15",
+              "code": "MOD05.15",
+              "name": "Hợp đồng, phụ lục, đơn hàng & vòng đời hợp đồng",
+              "group": "Báo giá & hợp đồng",
+              "description": "Sinh hợp đồng từ báo giá đã duyệt; gia hạn, điều chỉnh, thanh lý; cảnh báo hết hạn",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-15.jpg",
+              "gallery": [
+                "assets/features/mod05-15-2.jpg",
+                "assets/features/mod05-15-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-16",
+              "code": "MOD05.16",
+              "name": "Ký hợp đồng điện tử",
+              "group": "Báo giá & hợp đồng",
+              "description": "Ký số hợp đồng, phụ lục, biên bản qua nhà cung cấp chữ ký số",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-16.jpg",
+              "gallery": [
+                "assets/features/mod05-16-2.jpg",
+                "assets/features/mod05-16-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-17",
+              "code": "MOD05.17",
+              "name": "Chỉ tiêu doanh số & bảng xếp hạng",
+              "group": "KPI & hoa hồng",
+              "description": "Giao chỉ tiêu theo nhân viên/nhóm/khu vực, leaderboard",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-17.jpg",
+              "gallery": [
+                "assets/features/mod05-17-2.jpg",
+                "assets/features/mod05-17-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-18",
+              "code": "MOD05.18",
+              "name": "Cơ chế hoa hồng & chốt kỳ",
+              "group": "KPI & hoa hồng",
+              "description": "Theo doanh thu, lợi nhuận, sản phẩm, khách mới/cũ; chốt kỳ sang bảng lương",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-18.jpg",
+              "gallery": [
+                "assets/features/mod05-18-2.jpg",
+                "assets/features/mod05-18-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-19",
+              "code": "MOD05.19",
+              "name": "Theo dõi công nợ của kinh doanh",
+              "group": "Công nợ kinh doanh",
+              "description": "Công nợ theo NVKD/khách hàng, cảnh báo quá hạn, đối soát nghiệm thu - hóa đơn",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-19.jpg",
+              "gallery": [
+                "assets/features/mod05-19-2.jpg",
+                "assets/features/mod05-19-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-20",
+              "code": "MOD05.20",
+              "name": "Ticket, khiếu nại, SLA & lịch chăm sóc",
+              "group": "Chăm sóc khách hàng",
+              "description": "Tiếp nhận, phân công, hạn xử lý; nhắc chăm sóc, nhắc gia hạn; CSAT/NPS",
+              "priority": "Should Have",
+              "image": "assets/features/mod05-20.jpg",
+              "gallery": [
+                "assets/features/mod05-20-2.jpg",
+                "assets/features/mod05-20-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-21",
+              "code": "MOD05.21",
+              "name": "Tổng đài & softphone",
+              "group": "Tích hợp",
+              "description": "Gọi trên phần mềm, ghi âm, popup thông tin khách khi có cuộc gọi",
+              "priority": "Could Have",
+              "image": "assets/features/mod05-21.jpg",
+              "gallery": [
+                "assets/features/mod05-21-2.jpg",
+                "assets/features/mod05-21-3.jpg"
+              ]
+            },
+            {
+              "id": "mod05-22",
+              "code": "MOD05.22",
+              "name": "Báo cáo phân tích hoạt động kinh doanh",
+              "group": "Báo cáo",
+              "description": "Doanh số theo nhân viên, khu vực, khách hàng, sản phẩm; khách mới/quay lại",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-22.jpg",
+              "gallery": [
+                "assets/features/mod05-22-2.jpg",
+                "assets/features/mod05-22-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod05-ss11",
+          "subsystemId": "ss11",
+          "code": "PH11",
+          "name": "Ứng dụng di động",
+          "short": "Mobile apps",
+          "desc": "Ứng dụng di động cho lãnh đạo, nhân viên, kinh doanh và kỹ thuật hiện trường.",
+          "cover": "assets/subsystems/ss11.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod05-23",
+              "code": "MOD05.23",
+              "name": "Ứng dụng cho kinh doanh",
+              "group": "Di động",
+              "description": "Tra slot trống, bản đồ vị trí, tạo báo giá nhanh, khách hàng được giao",
+              "priority": "Must Have",
+              "image": "assets/features/mod05-23.jpg",
+              "gallery": [
+                "assets/features/mod05-23-2.jpg",
+                "assets/features/mod05-23-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod06",
+      "code": "MOD06",
+      "name": "Quản lý sản xuất",
+      "tagline": "Từ vị trí mới đến nghiệm thu",
+      "desc": "Phát triển vị trí mới, khảo sát - chấm điểm, BOM, kế hoạch & lệnh sản xuất, QC, kho, giá thành, thi công - lắp đặt.",
+      "highlight": false,
+      "featureCount": 12,
+      "benefits": [
+        "Pipeline 8 bước vị trí mới",
+        "BOM & MRP",
+        "Thi công hiện trường"
+      ],
+      "cover": "assets/modules/mod06.jpg",
+      "icon": "assets/modules/mod06-icon.png",
+      "subsystemCount": 1,
+      "subsystems": [
+        {
+          "id": "mod06-ss01",
+          "subsystemId": "ss01",
+          "code": "PH01",
+          "name": "Quản trị tài nguyên, vị trí & hiệu quả đầu tư",
+          "short": "Tài nguyên & vị trí",
+          "desc": "Quản lý vị trí quảng cáo, màn hình LED và hiệu quả đầu tư CAPEX/OPEX.",
+          "cover": "assets/subsystems/ss01.jpg",
+          "featureCount": 12,
+          "features": [
+            {
+              "id": "mod06-01",
+              "code": "MOD06.01",
+              "name": "Pipeline phát triển vị trí mới 8 bước có phê duyệt",
+              "group": "Phát triển vị trí",
+              "description": "Tìm vị trí → khảo sát → đánh giá → thương lượng → duyệt đầu tư → lắp đặt → nghiệm thu → mở bán",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-01.jpg",
+              "gallery": [
+                "assets/features/mod06-01-2.jpg",
+                "assets/features/mod06-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-02",
+              "code": "MOD06.02",
+              "name": "Khảo sát hiện trường trên điện thoại",
+              "group": "Phát triển vị trí",
+              "description": "Chụp ảnh, ghi GPS, đo đạc theo checklist; dữ liệu về hệ thống ngay tại chỗ",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-02.jpg",
+              "gallery": [
+                "assets/features/mod06-02-2.jpg",
+                "assets/features/mod06-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-03",
+              "code": "MOD06.03",
+              "name": "Chấm điểm vị trí tiềm năng",
+              "group": "Phát triển vị trí",
+              "description": "Đánh giá theo lưu lượng, tầm nhìn, đối thủ xung quanh, chi phí",
+              "priority": "Should Have",
+              "image": "assets/features/mod06-03.jpg",
+              "gallery": [
+                "assets/features/mod06-03-2.jpg",
+                "assets/features/mod06-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-04",
+              "code": "MOD06.04",
+              "name": "Định mức vật tư (BOM) cho biển bảng / màn hình",
+              "group": "Thiết lập sản xuất",
+              "description": "BOM nhiều cấp, phiên bản, vật tư thay thế",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-04.jpg",
+              "gallery": [
+                "assets/features/mod06-04-2.jpg",
+                "assets/features/mod06-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-05",
+              "code": "MOD06.05",
+              "name": "Quy trình công đoạn (Routing)",
+              "group": "Thiết lập sản xuất",
+              "description": "Công đoạn, tổ đội/máy, thời gian định mức, năng lực",
+              "priority": "Should Have",
+              "image": "assets/features/mod06-05.jpg",
+              "gallery": [
+                "assets/features/mod06-05-2.jpg",
+                "assets/features/mod06-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-06",
+              "code": "MOD06.06",
+              "name": "Kế hoạch sản xuất & nhu cầu vật tư (MRP)",
+              "group": "Kế hoạch",
+              "description": "Lập kế hoạch từ hợp đồng/dự án, tính nhu cầu vật tư, đề xuất mua",
+              "priority": "Should Have",
+              "image": "assets/features/mod06-06.jpg",
+              "gallery": [
+                "assets/features/mod06-06-2.jpg",
+                "assets/features/mod06-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-07",
+              "code": "MOD06.07",
+              "name": "Lệnh sản xuất & điều độ",
+              "group": "Kế hoạch",
+              "description": "Phát lệnh, cấp phát vật tư, phân công tổ/ca, theo dõi trạng thái",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-07.jpg",
+              "gallery": [
+                "assets/features/mod06-07-2.jpg",
+                "assets/features/mod06-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-08",
+              "code": "MOD06.08",
+              "name": "Ghi nhận sản lượng & kiểm tra chất lượng (QC)",
+              "group": "Thực thi",
+              "description": "Báo cáo sản lượng, phế phẩm bằng điện thoại; phiếu QC theo công đoạn",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-08.jpg",
+              "gallery": [
+                "assets/features/mod06-08-2.jpg",
+                "assets/features/mod06-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-09",
+              "code": "MOD06.09",
+              "name": "Nhập - xuất - tồn kho vật tư, thành phẩm (lô/serial)",
+              "group": "Kho",
+              "description": "Phiếu kho, chuyển kho, kiểm kê, truy xuất theo lô/serial",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-09.jpg",
+              "gallery": [
+                "assets/features/mod06-09-2.jpg",
+                "assets/features/mod06-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-10",
+              "code": "MOD06.10",
+              "name": "Giá thành sản xuất / thi công",
+              "group": "Chi phí",
+              "description": "Tập hợp vật tư, nhân công, chi phí chung; giá thành theo lệnh/công trình",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-10.jpg",
+              "gallery": [
+                "assets/features/mod06-10-2.jpg",
+                "assets/features/mod06-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-11",
+              "code": "MOD06.11",
+              "name": "Thi công - lắp đặt - nghiệm thu hiện trường",
+              "group": "Thi công",
+              "description": "Work order thi công biển/màn hình, checklist, ảnh nghiệm thu, đưa vào khai thác",
+              "priority": "Must Have",
+              "image": "assets/features/mod06-11.jpg",
+              "gallery": [
+                "assets/features/mod06-11-2.jpg",
+                "assets/features/mod06-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod06-12",
+              "code": "MOD06.12",
+              "name": "Dashboard sản xuất & thi công",
+              "group": "Hiệu suất",
+              "description": "Tiến độ lệnh/công trình, năng suất, tỷ lệ lỗi",
+              "priority": "Should Have",
+              "image": "assets/features/mod06-12.jpg",
+              "gallery": [
+                "assets/features/mod06-12-2.jpg",
+                "assets/features/mod06-12-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod07",
+      "code": "MOD07",
+      "name": "Quản lý mua hàng",
+      "tagline": "NCC đến đối chiếu 3 chiều",
+      "desc": "Nhà cung cấp - nhà thầu, PR, RFQ, PO, nhận hàng, đối chiếu 3 chiều, công nợ NCC, linh kiện LED, cổng NCC.",
+      "highlight": false,
+      "featureCount": 9,
+      "benefits": [
+        "Đối chiếu PO-GRN-HĐ",
+        "Linh kiện LED & BH",
+        "Cổng NCC"
+      ],
+      "cover": "assets/modules/mod07.jpg",
+      "icon": "assets/modules/mod07-icon.png",
+      "subsystemCount": 1,
+      "subsystems": [
+        {
+          "id": "mod07-ss07",
+          "subsystemId": "ss07",
+          "code": "PH07",
+          "name": "Bảo trì & quản lý tài sản",
+          "short": "Bảo trì & tài sản",
+          "desc": "Bảo trì định kỳ, work order, linh kiện và theo dõi chi phí sửa chữa theo tài sản.",
+          "cover": "assets/subsystems/ss07.jpg",
+          "featureCount": 9,
+          "features": [
+            {
+              "id": "mod07-01",
+              "code": "MOD07.01",
+              "name": "Hồ sơ nhà cung cấp, nhà thầu & đánh giá",
+              "group": "Nhà cung cấp",
+              "description": "Năng lực, pháp lý, chấm điểm chất lượng - tiến độ - giá",
+              "priority": "Must Have",
+              "image": "assets/features/mod07-01.jpg",
+              "gallery": [
+                "assets/features/mod07-01-2.jpg",
+                "assets/features/mod07-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-02",
+              "code": "MOD07.02",
+              "name": "Yêu cầu mua hàng (PR) & duyệt đa cấp",
+              "group": "Yêu cầu mua",
+              "description": "Đề xuất mua theo phòng ban/dự án, duyệt theo hạn mức",
+              "priority": "Must Have",
+              "image": "assets/features/mod07-02.jpg",
+              "gallery": [
+                "assets/features/mod07-02-2.jpg",
+                "assets/features/mod07-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-03",
+              "code": "MOD07.03",
+              "name": "Yêu cầu báo giá (RFQ) & so sánh báo giá",
+              "group": "Tìm nguồn",
+              "description": "Gửi RFQ nhiều NCC, bảng so sánh giá - điều kiện",
+              "priority": "Should Have",
+              "image": "assets/features/mod07-03.jpg",
+              "gallery": [
+                "assets/features/mod07-03-2.jpg",
+                "assets/features/mod07-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-04",
+              "code": "MOD07.04",
+              "name": "Đơn mua hàng (PO) & hợp đồng khung",
+              "group": "Đặt hàng",
+              "description": "Sinh PO từ PR/RFQ, giao hàng từng phần, giá theo hợp đồng khung",
+              "priority": "Must Have",
+              "image": "assets/features/mod07-04.jpg",
+              "gallery": [
+                "assets/features/mod07-04-2.jpg",
+                "assets/features/mod07-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-05",
+              "code": "MOD07.05",
+              "name": "Nhận hàng (GRN) & kiểm tra chất lượng đầu vào",
+              "group": "Nhận hàng",
+              "description": "Nhận hàng theo PO, QC đầu vào, trả hàng NCC",
+              "priority": "Must Have",
+              "image": "assets/features/mod07-05.jpg",
+              "gallery": [
+                "assets/features/mod07-05-2.jpg",
+                "assets/features/mod07-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-06",
+              "code": "MOD07.06",
+              "name": "Đối chiếu 3 chiều PO - GRN - Hóa đơn & đề nghị thanh toán",
+              "group": "Thanh toán",
+              "description": "Tự khớp số lượng/đơn giá trước khi thanh toán, liên thông công nợ phải trả",
+              "priority": "Must Have",
+              "image": "assets/features/mod07-06.jpg",
+              "gallery": [
+                "assets/features/mod07-06-2.jpg",
+                "assets/features/mod07-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-07",
+              "code": "MOD07.07",
+              "name": "Danh mục linh kiện, vật tư LED & bảo hành NCC",
+              "group": "Linh kiện & vật tư",
+              "description": "Module LED, card, nguồn; theo dõi bảo hành theo NCC/lô hàng",
+              "priority": "Must Have",
+              "image": "assets/features/mod07-07.jpg",
+              "gallery": [
+                "assets/features/mod07-07-2.jpg",
+                "assets/features/mod07-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-08",
+              "code": "MOD07.08",
+              "name": "Ngân sách & báo cáo mua hàng",
+              "group": "Kiểm soát",
+              "description": "Kiểm soát PR/PO theo ngân sách; chi tiêu theo NCC, mặt hàng, tiết kiệm",
+              "priority": "Should Have",
+              "image": "assets/features/mod07-08.jpg",
+              "gallery": [
+                "assets/features/mod07-08-2.jpg",
+                "assets/features/mod07-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod07-09",
+              "code": "MOD07.09",
+              "name": "Cổng thông tin nhà cung cấp",
+              "group": "Cổng NCC",
+              "description": "NCC phản hồi RFQ, xác nhận PO, cập nhật giao hàng trực tuyến",
+              "priority": "Could Have",
+              "image": "assets/features/mod07-09.jpg",
+              "gallery": [
+                "assets/features/mod07-09-2.jpg",
+                "assets/features/mod07-09-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod08",
+      "code": "MOD08",
+      "name": "Quản lý thiết bị (màn hình LED)",
+      "tagline": "IoT realtime & AI camera",
+      "desc": "Hồ sơ vị trí - màn hình, kết nối đa hãng, giám sát realtime, điều khiển từ xa, IoT điện năng, AI camera, bảo trì, app kỹ thuật.",
+      "highlight": true,
+      "featureCount": 21,
+      "benefits": [
+        "Kết nối đa hãng controller",
+        "Giám sát 24/7",
+        "Edge AI đo khán giả"
+      ],
+      "cover": "assets/modules/mod08.jpg",
+      "icon": "assets/modules/mod08-icon.png",
+      "subsystemCount": 6,
+      "subsystems": [
+        {
+          "id": "mod08-ss01",
+          "subsystemId": "ss01",
+          "code": "PH01",
+          "name": "Quản trị tài nguyên, vị trí & hiệu quả đầu tư",
+          "short": "Tài nguyên & vị trí",
+          "desc": "Quản lý vị trí quảng cáo, màn hình LED và hiệu quả đầu tư CAPEX/OPEX.",
+          "cover": "assets/subsystems/ss01.jpg",
+          "featureCount": 4,
+          "features": [
+            {
+              "id": "mod08-01",
+              "code": "MOD08.01",
+              "name": "Hồ sơ vị trí, màn hình LED & thiết bị",
+              "group": "Vị trí & thiết bị",
+              "description": "Mã điểm chống trùng, thông số pixel pitch/cabinet/card/player, ảnh ngày-đêm, tài liệu",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-01.jpg",
+              "gallery": [
+                "assets/features/mod08-01-2.jpg",
+                "assets/features/mod08-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-02",
+              "code": "MOD08.02",
+              "name": "Bản đồ GPS & phân cấp Vị trí → Kết cấu → Màn hình → Player",
+              "group": "Vị trí & thiết bị",
+              "description": "Bản đồ lọc thông minh, trạng thái & lịch sử khai thác",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-02.jpg",
+              "gallery": [
+                "assets/features/mod08-02-2.jpg",
+                "assets/features/mod08-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-03",
+              "code": "MOD08.03",
+              "name": "Pháp lý, thuê mặt bằng & gia hạn",
+              "group": "Pháp lý vị trí",
+              "description": "Giấy phép, hợp đồng thuê, lịch trả tiền thuê, cảnh báo 30/60/90 ngày, khóa bán vị trí thiếu pháp lý",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-03.jpg",
+              "gallery": [
+                "assets/features/mod08-03-2.jpg",
+                "assets/features/mod08-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-04",
+              "code": "MOD08.04",
+              "name": "Thẩm định đầu tư CAPEX/OPEX, ROI & hoàn vốn",
+              "group": "Hiệu quả đầu tư",
+              "description": "Phương án đầu tư, chi phí vận hành, lợi nhuận, ROI, payback theo từng màn hình",
+              "priority": "Should Have",
+              "image": "assets/features/mod08-04.jpg",
+              "gallery": [
+                "assets/features/mod08-04-2.jpg",
+                "assets/features/mod08-04-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod08-ss03",
+          "subsystemId": "ss03",
+          "code": "PH03",
+          "name": "Đo lường khán giả bằng AI camera",
+          "short": "AI Camera",
+          "desc": "Edge AI đo lưu lượng, lượt nhìn và xác minh hiển thị thực tế trên màn hình.",
+          "cover": "assets/subsystems/ss03.jpg",
+          "featureCount": 3,
+          "features": [
+            {
+              "id": "mod08-13",
+              "code": "MOD08.13",
+              "name": "Camera xác minh hiển thị & phát hiện lỗi",
+              "group": "AI Camera",
+              "description": "Màn đen, sọc, mất điểm ảnh, sai màu, nội dung đứng, vật cản che khuất, an ninh vị trí",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-13.jpg",
+              "gallery": [
+                "assets/features/mod08-13-2.jpg",
+                "assets/features/mod08-13-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-14",
+              "code": "MOD08.14",
+              "name": "Edge AI đo khán giả: lưu lượng (OTS), lượt nhìn, thời gian chú ý",
+              "group": "AI Camera",
+              "description": "Xử lý tại thiết bị, chỉ gửi số liệu ẩn danh - bảo vệ quyền riêng tư",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-14.jpg",
+              "gallery": [
+                "assets/features/mod08-14-2.jpg",
+                "assets/features/mod08-14-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-15",
+              "code": "MOD08.15",
+              "name": "Chân dung khán giả & chỉ số tiếp cận (Impressions, Reach, CPM)",
+              "group": "AI Camera",
+              "description": "Nhóm tuổi/giới tính ước lượng, ghép nhật ký phát để tính hiệu quả từng quảng cáo",
+              "priority": "Should Have",
+              "image": "assets/features/mod08-15.jpg",
+              "gallery": [
+                "assets/features/mod08-15-2.jpg",
+                "assets/features/mod08-15-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod08-ss05",
+          "subsystemId": "ss05",
+          "code": "PH05",
+          "name": "Triển khai chiến dịch & vận hành nội dung (CMS)",
+          "short": "CMS & chiến dịch",
+          "desc": "Điều phối chiến dịch, thư viện media, lịch phát và phân phối nội dung tới màn hình.",
+          "cover": "assets/subsystems/ss05.jpg",
+          "featureCount": 6,
+          "features": [
+            {
+              "id": "mod08-07",
+              "code": "MOD08.07",
+              "name": "Giám sát realtime: online/offline, nhiệt độ, điện áp, quạt",
+              "group": "Giám sát",
+              "description": "Trạng thái tức thời toàn mạng lưới qua WebSocket/MQTT",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-07.jpg",
+              "gallery": [
+                "assets/features/mod08-07-2.jpg",
+                "assets/features/mod08-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-08",
+              "code": "MOD08.08",
+              "name": "Cảnh báo sự cố tức thời đa kênh",
+              "group": "Giám sát",
+              "description": "App, Zalo OA, SMS, Email theo mức độ; escalation theo SLA",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-08.jpg",
+              "gallery": [
+                "assets/features/mod08-08-2.jpg",
+                "assets/features/mod08-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-09",
+              "code": "MOD08.09",
+              "name": "Điều khiển từ xa hàng loạt",
+              "group": "Điều khiển từ xa",
+              "description": "Bật/tắt, khởi động lại, độ sáng, âm lượng, chụp màn hình thực tế",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-09.jpg",
+              "gallery": [
+                "assets/features/mod08-09-2.jpg",
+                "assets/features/mod08-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-10",
+              "code": "MOD08.10",
+              "name": "Lịch bật/tắt & tự chỉnh độ sáng",
+              "group": "Điều khiển từ xa",
+              "description": "Theo khung giờ, giờ mặt trời, cảm biến ánh sáng - tiết kiệm điện",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-10.jpg",
+              "gallery": [
+                "assets/features/mod08-10-2.jpg",
+                "assets/features/mod08-10-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-12",
+              "code": "MOD08.12",
+              "name": "Đo điện năng tiêu thụ (smart meter IoT)",
+              "group": "IoT & năng lượng",
+              "description": "Thu thập kWh từng màn hình, chi phí điện theo vị trí",
+              "priority": "Should Have",
+              "image": "assets/features/mod08-12.jpg",
+              "gallery": [
+                "assets/features/mod08-12-2.jpg",
+                "assets/features/mod08-12-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-16",
+              "code": "MOD08.16",
+              "name": "Chỉ số Uptime, MTTR, SLA thiết bị",
+              "group": "Vận hành & bảo trì",
+              "description": "Thời gian hoạt động, thời gian khắc phục theo màn hình/khu vực/nhà thầu",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-16.jpg",
+              "gallery": [
+                "assets/features/mod08-16-2.jpg",
+                "assets/features/mod08-16-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod08-ss07",
+          "subsystemId": "ss07",
+          "code": "PH07",
+          "name": "Bảo trì & quản lý tài sản",
+          "short": "Bảo trì & tài sản",
+          "desc": "Bảo trì định kỳ, work order, linh kiện và theo dõi chi phí sửa chữa theo tài sản.",
+          "cover": "assets/subsystems/ss07.jpg",
+          "featureCount": 3,
+          "features": [
+            {
+              "id": "mod08-17",
+              "code": "MOD08.17",
+              "name": "Bảo trì định kỳ & work order tự tạo từ cảnh báo",
+              "group": "Vận hành & bảo trì",
+              "description": "Lịch bảo trì, phiếu sửa chữa theo SLA, cập nhật kèm ảnh, xác minh phục hồi",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-17.jpg",
+              "gallery": [
+                "assets/features/mod08-17-2.jpg",
+                "assets/features/mod08-17-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-18",
+              "code": "MOD08.18",
+              "name": "Bảo hành, linh kiện & chi phí sửa chữa theo tài sản",
+              "group": "Vận hành & bảo trì",
+              "description": "Lịch sử thay module/card, chi phí sửa chữa theo từng màn hình",
+              "priority": "Should Have",
+              "image": "assets/features/mod08-18.jpg",
+              "gallery": [
+                "assets/features/mod08-18-2.jpg",
+                "assets/features/mod08-18-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-19",
+              "code": "MOD08.19",
+              "name": "Tài sản, trang thiết bị cấp phát nội bộ",
+              "group": "Vận hành & bảo trì",
+              "description": "Cấp phát/thu hồi, mã QR, kiểm kê tài sản nội bộ",
+              "priority": "Should Have",
+              "image": "assets/features/mod08-19.jpg",
+              "gallery": [
+                "assets/features/mod08-19-2.jpg",
+                "assets/features/mod08-19-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod08-ss11",
+          "subsystemId": "ss11",
+          "code": "PH11",
+          "name": "Ứng dụng di động",
+          "short": "Mobile apps",
+          "desc": "Ứng dụng di động cho lãnh đạo, nhân viên, kinh doanh và kỹ thuật hiện trường.",
+          "cover": "assets/subsystems/ss11.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod08-20",
+              "code": "MOD08.20",
+              "name": "Ứng dụng cho kỹ thuật hiện trường",
+              "group": "Di động",
+              "description": "Nhận phiếu sửa chữa, khảo sát, chụp ảnh nghiệm thu, chấm công GPS",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-20.jpg",
+              "gallery": [
+                "assets/features/mod08-20-2.jpg",
+                "assets/features/mod08-20-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod08-ss13",
+          "subsystemId": "ss13",
+          "code": "PH13",
+          "name": "Nền tảng: phân quyền, quy trình, tích hợp, bảo mật",
+          "short": "Nền tảng lõi",
+          "desc": "Phân quyền, quy trình duyệt, tích hợp phần cứng, bảo mật và kho dữ liệu dùng chung.",
+          "cover": "assets/subsystems/ss13.jpg",
+          "featureCount": 4,
+          "features": [
+            {
+              "id": "mod08-05",
+              "code": "MOD08.05",
+              "name": "Kết nối đa hãng controller LED (Novastar, Colorlight, Huidu…)",
+              "group": "Kết nối phần cứng",
+              "description": "Lớp adapter chuẩn hóa SDK/giao thức các hãng; không phụ thuộc một nhà cung cấp",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-05.jpg",
+              "gallery": [
+                "assets/features/mod08-05-2.jpg",
+                "assets/features/mod08-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-06",
+              "code": "MOD08.06",
+              "name": "Agent trên player Android / Windows / Linux",
+              "group": "Kết nối phần cứng",
+              "description": "Heartbeat, thu thập trạng thái, nhận lệnh, tự phục hồi khi treo",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-06.jpg",
+              "gallery": [
+                "assets/features/mod08-06-2.jpg",
+                "assets/features/mod08-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-11",
+              "code": "MOD08.11",
+              "name": "Cập nhật firmware / ứng dụng OTA",
+              "group": "Điều khiển từ xa",
+              "description": "Cập nhật theo nhóm, rollout từng đợt, rollback khi lỗi",
+              "priority": "Should Have",
+              "image": "assets/features/mod08-11.jpg",
+              "gallery": [
+                "assets/features/mod08-11-2.jpg",
+                "assets/features/mod08-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod08-21",
+              "code": "MOD08.21",
+              "name": "Nhật ký thiết bị & audit lệnh điều khiển",
+              "group": "Bảo mật",
+              "description": "Ghi lại mọi lệnh, người thực hiện, thời điểm, kết quả",
+              "priority": "Must Have",
+              "image": "assets/features/mod08-21.jpg",
+              "gallery": [
+                "assets/features/mod08-21-2.jpg",
+                "assets/features/mod08-21-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod09",
+      "code": "MOD09",
+      "name": "Quản lý nội dung phát trên màn hình",
+      "tagline": "CMS, lịch phát & Proof of Play",
+      "desc": "Chiến dịch, CMS duyệt đa cấp, layout, lịch phát, tồn kho slot, CDN, offline, video wall, PoP/PoD, cổng khách hàng, programmatic DOOH.",
+      "highlight": true,
+      "featureCount": 22,
+      "benefits": [
+        "Lịch phát chính xác đến giây",
+        "Proof of Play có chữ ký số",
+        "Client Portal tự phục vụ"
+      ],
+      "cover": "assets/modules/mod09.jpg",
+      "icon": "assets/modules/mod09-icon.png",
+      "subsystemCount": 4,
+      "subsystems": [
+        {
+          "id": "mod09-ss02",
+          "subsystemId": "ss02",
+          "code": "PH02",
+          "name": "Tồn kho slot, độ phủ & thời lượng trống",
+          "short": "Tồn kho slot",
+          "desc": "Theo dõi slot trống/đã bán, fill rate và thời lượng phát còn trống theo màn hình.",
+          "cover": "assets/subsystems/ss02.jpg",
+          "featureCount": 3,
+          "features": [
+            {
+              "id": "mod09-08",
+              "code": "MOD09.08",
+              "name": "Tồn kho slot, tra cứu tức thì, giữ chỗ chống bán trùng",
+              "group": "Tồn kho slot",
+              "description": "Slot trống/giữ chỗ/đã bán theo thời gian; giữ chỗ tự hết hạn",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-08.jpg",
+              "gallery": [
+                "assets/features/mod09-08-2.jpg",
+                "assets/features/mod09-08-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-09",
+              "code": "MOD09.09",
+              "name": "Fill rate, heatmap độ phủ, Share of Voice",
+              "group": "Tồn kho slot",
+              "description": "Heatmap giờ × ngày × màn hình, xếp hạng màn hình, so sánh theo kỳ",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-09.jpg",
+              "gallery": [
+                "assets/features/mod09-09-2.jpg",
+                "assets/features/mod09-09-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-10",
+              "code": "MOD09.10",
+              "name": "Phân tích thời lượng trống & tự lấp khung trống",
+              "group": "Tồn kho slot",
+              "description": "Giây trống, doanh thu bỏ lỡ, dự báo khung trống, tự chèn house ads",
+              "priority": "Should Have",
+              "image": "assets/features/mod09-10.jpg",
+              "gallery": [
+                "assets/features/mod09-10-2.jpg",
+                "assets/features/mod09-10-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod09-ss05",
+          "subsystemId": "ss05",
+          "code": "PH05",
+          "name": "Triển khai chiến dịch & vận hành nội dung (CMS)",
+          "short": "CMS & chiến dịch",
+          "desc": "Điều phối chiến dịch, thư viện media, lịch phát và phân phối nội dung tới màn hình.",
+          "cover": "assets/subsystems/ss05.jpg",
+          "featureCount": 12,
+          "features": [
+            {
+              "id": "mod09-01",
+              "code": "MOD09.01",
+              "name": "Tạo chiến dịch tự động từ hợp đồng & giao việc liên phòng ban",
+              "group": "Điều phối chiến dịch",
+              "description": "Từ hợp đồng đến lên sóng: mốc tiến độ, giao việc kinh doanh - nội dung - kỹ thuật",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-01.jpg",
+              "gallery": [
+                "assets/features/mod09-01-2.jpg",
+                "assets/features/mod09-01-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-02",
+              "code": "MOD09.02",
+              "name": "Thư viện media, phiên bản, transcode tự động",
+              "group": "Thư viện nội dung",
+              "description": "Video/ảnh/HTML5; chuyển đổi theo độ phân giải từng màn hình; kiểm tra codec, thời lượng",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-02.jpg",
+              "gallery": [
+                "assets/features/mod09-02-2.jpg",
+                "assets/features/mod09-02-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-03",
+              "code": "MOD09.03",
+              "name": "Duyệt nội dung đa cấp Khách hàng - Kinh doanh - Vận hành",
+              "group": "Kiểm duyệt",
+              "description": "Duyệt/từ chối có ghi chú, chặn phát nội dung chưa duyệt / hết hạn",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-03.jpg",
+              "gallery": [
+                "assets/features/mod09-03-2.jpg",
+                "assets/features/mod09-03-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-04",
+              "code": "MOD09.04",
+              "name": "Layout đa vùng & template",
+              "group": "Thiết kế",
+              "description": "Chia vùng video/ảnh/ticker/đồng hồ/thời tiết; trình soạn thảo kéo thả",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-04.jpg",
+              "gallery": [
+                "assets/features/mod09-04-2.jpg",
+                "assets/features/mod09-04-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-05",
+              "code": "MOD09.05",
+              "name": "Playlist, loop, slot theo khung giờ",
+              "group": "Lập lịch",
+              "description": "Vòng phát theo slot giây, tần suất, khung giờ, ngày trong tuần",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-05.jpg",
+              "gallery": [
+                "assets/features/mod09-05-2.jpg",
+                "assets/features/mod09-05-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-06",
+              "code": "MOD09.06",
+              "name": "Lịch phát tập trung & tự phát hiện xung đột",
+              "group": "Lập lịch",
+              "description": "Trùng slot, vượt thời lượng loop, đối thủ cùng ngành trong một vòng phát",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-06.jpg",
+              "gallery": [
+                "assets/features/mod09-06-2.jpg",
+                "assets/features/mod09-06-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-07",
+              "code": "MOD09.07",
+              "name": "Phát khẩn cấp, chèn ngang & khôi phục",
+              "group": "Lập lịch",
+              "description": "Đẩy nội dung khẩn tới nhóm màn hình, tự khôi phục lịch cũ",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-07.jpg",
+              "gallery": [
+                "assets/features/mod09-07-2.jpg",
+                "assets/features/mod09-07-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-11",
+              "code": "MOD09.11",
+              "name": "Phân phối nội dung theo màn hình / nhóm / khu vực (CDN)",
+              "group": "Phân phối",
+              "description": "Tải trước, xác nhận nhận lệnh, tự gửi lại khi lỗi, tiết kiệm băng thông",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-11.jpg",
+              "gallery": [
+                "assets/features/mod09-11-2.jpg",
+                "assets/features/mod09-11-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-12",
+              "code": "MOD09.12",
+              "name": "Phát offline & đồng bộ khi mất mạng",
+              "group": "Phân phối",
+              "description": "Player phát tiếp khi mất mạng, đồng bộ log khi có mạng, chống đếm trùng",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-12.jpg",
+              "gallery": [
+                "assets/features/mod09-12-2.jpg",
+                "assets/features/mod09-12-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-13",
+              "code": "MOD09.13",
+              "name": "Đồng bộ phát nhiều màn hình (video wall sync)",
+              "group": "Phân phối",
+              "description": "Đồng bộ khung hình giữa nhiều player/màn hình ghép",
+              "priority": "Should Have",
+              "image": "assets/features/mod09-13.jpg",
+              "gallery": [
+                "assets/features/mod09-13-2.jpg",
+                "assets/features/mod09-13-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-14",
+              "code": "MOD09.14",
+              "name": "Dynamic content theo thời tiết, giờ, lưu lượng khán giả",
+              "group": "Nội dung động",
+              "description": "Tự đổi nội dung theo nhiệt độ, mưa nắng, khung giờ, dữ liệu AI camera",
+              "priority": "Should Have",
+              "image": "assets/features/mod09-14.jpg",
+              "gallery": [
+                "assets/features/mod09-14-2.jpg",
+                "assets/features/mod09-14-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-15",
+              "code": "MOD09.15",
+              "name": "Dữ liệu realtime & mã QR đo tương tác",
+              "group": "Nội dung động",
+              "description": "Widget tin tức, tỷ giá, RSS/API; QR động theo chiến dịch",
+              "priority": "Should Have",
+              "image": "assets/features/mod09-15.jpg",
+              "gallery": [
+                "assets/features/mod09-15-2.jpg",
+                "assets/features/mod09-15-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod09-ss06",
+          "subsystemId": "ss06",
+          "code": "PH06",
+          "name": "Đối soát, nghiệm thu & cổng khách hàng",
+          "short": "Đối soát & portal",
+          "desc": "Proof of Play/Display, phát bù, nghiệm thu và cổng khách hàng tự phục vụ.",
+          "cover": "assets/subsystems/ss06.jpg",
+          "featureCount": 6,
+          "features": [
+            {
+              "id": "mod09-16",
+              "code": "MOD09.16",
+              "name": "Proof of Play - log phát & đối soát kế hoạch/thực tế",
+              "group": "Đối soát",
+              "description": "Log từng lượt phát có chữ ký số, đối chiếu kế hoạch - thực tế",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-16.jpg",
+              "gallery": [
+                "assets/features/mod09-16-2.jpg",
+                "assets/features/mod09-16-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-17",
+              "code": "MOD09.17",
+              "name": "Proof of Display bằng ảnh/video",
+              "group": "Đối soát",
+              "description": "Ảnh camera đúng thời điểm phát, gắn thời gian - vị trí",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-17.jpg",
+              "gallery": [
+                "assets/features/mod09-17-2.jpg",
+                "assets/features/mod09-17-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-18",
+              "code": "MOD09.18",
+              "name": "Phát bù, điều chỉnh & bồi hoàn",
+              "group": "Đối soát",
+              "description": "Tự đề xuất phương án phát bù khi thiếu lượt, ghi nhận bồi hoàn",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-18.jpg",
+              "gallery": [
+                "assets/features/mod09-18-2.jpg",
+                "assets/features/mod09-18-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-19",
+              "code": "MOD09.19",
+              "name": "Báo cáo PoP & biên bản nghiệm thu tự động",
+              "group": "Đối soát",
+              "description": "Xuất báo cáo, biên bản nghiệm thu chiến dịch theo mẫu",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-19.jpg",
+              "gallery": [
+                "assets/features/mod09-19-2.jpg",
+                "assets/features/mod09-19-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-20",
+              "code": "MOD09.20",
+              "name": "Client Portal: theo dõi chiến dịch, bằng chứng, công nợ",
+              "group": "Cổng khách hàng",
+              "description": "Khách tự xem tiến độ, bằng chứng phát, số liệu khán giả, nghiệm thu, công nợ 24/7; mang thương hiệu",
+              "priority": "Must Have",
+              "image": "assets/features/mod09-20.jpg",
+              "gallery": [
+                "assets/features/mod09-20-2.jpg",
+                "assets/features/mod09-20-3.jpg"
+              ]
+            },
+            {
+              "id": "mod09-21",
+              "code": "MOD09.21",
+              "name": "Tự đặt slot trực tuyến (self-service booking)",
+              "group": "Cổng khách hàng",
+              "description": "Khách chọn màn hình, khung giờ, tải nội dung, gửi duyệt, thanh toán",
+              "priority": "Should Have",
+              "image": "assets/features/mod09-21.jpg",
+              "gallery": [
+                "assets/features/mod09-21-2.jpg",
+                "assets/features/mod09-21-3.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod09-ss13",
+          "subsystemId": "ss13",
+          "code": "PH13",
+          "name": "Nền tảng: phân quyền, quy trình, tích hợp, bảo mật",
+          "short": "Nền tảng lõi",
+          "desc": "Phân quyền, quy trình duyệt, tích hợp phần cứng, bảo mật và kho dữ liệu dùng chung.",
+          "cover": "assets/subsystems/ss13.jpg",
+          "featureCount": 1,
+          "features": [
+            {
+              "id": "mod09-22",
+              "code": "MOD09.22",
+              "name": "Sẵn sàng bán quảng cáo tự động (Programmatic DOOH)",
+              "group": "Mở rộng doanh thu",
+              "description": "Chuẩn hóa tồn kho slot & API để kết nối nền tảng mua quảng cáo tự động",
+              "priority": "Could Have",
+              "image": "assets/features/mod09-22.jpg",
+              "gallery": [
+                "assets/features/mod09-22-2.jpg",
+                "assets/features/mod09-22-3.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
