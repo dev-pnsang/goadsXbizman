@@ -79,7 +79,7 @@
 | MOD05.07 | Thư viện file chào sản phẩm | Minh họa |
 | MOD05.11 | Bảng giá đa chiều, giá theo kênh & theo khán giả | Minh họa |
 | MOD05.13 | Phân tích | Minh họa |
-| MOD05.01 | Danh mục khách hàng, đại lý, agency | Ảnh thật |
+| MOD05.01 | Danh mục khách hàng, đại lý, agency | Minh họa |
 | MOD05.02 | Người liên hệ & lịch sử tương tác 360° | Ảnh thật |
 | MOD05.03 | Đăng ký bảo hộ khách hàng / cơ hội | Ảnh thật |
 | MOD05.04 | Sales pipeline Kanban & nhắc việc | Ảnh thật |
