@@ -2,17 +2,17 @@
 
 Ảnh chụp thật = chụp từ CommaDesk, tổ chức `doanh-nghiep-f` (GOADS Media Technology). Ảnh minh họa = dựng từ mẫu HTML cho chức năng CommaDesk chưa có màn hình phù hợp.
 
-- Ảnh chụp thật: **44/155** chức năng + 5 ảnh cover module (mod01, 02, 04, 05, 08)
-- Ảnh minh họa: **111** chức năng, 4 cover module, 13 phân hệ, 2 overview
+- Ảnh chụp thật: **45/155** chức năng + 5 ảnh cover module (mod01, 02, 04, 05, 08)
+- Ảnh minh họa: **110** chức năng, 4 cover module, 13 phân hệ, 2 overview
 
 | Mã | Chức năng | Nguồn |
 |---|---|---|
 | MOD01.13 | Dashboard rút gọn & phê duyệt nhanh cho lãnh đạo trên điện thoại | Minh họa |
 | MOD01.01 | Dashboard CEO: doanh thu, chi phí, lợi nhuận, dòng tiền | Ảnh thật |
 | MOD01.02 | Chỉ số vận hành DOOH: độ phủ slot, thời lượng trống, khán giả | Minh họa |
-| MOD01.03 | Tình trạng thiết bị & vận hành | Ảnh thật |
-| MOD01.04 | Dashboard theo vai trò (Kinh doanh / Nhân sự / Dự án) | Ảnh thật |
-| MOD01.05 | KPI realtime & drill-down đa cấp | Ảnh thật |
+| MOD01.03 | Tình trạng thiết bị & vận hành | Minh họa |
+| MOD01.04 | Dashboard theo vai trò (Kinh doanh / Nhân sự / Dự án) | Minh họa |
+| MOD01.05 | KPI realtime & drill-down đa cấp | Minh họa |
 | MOD01.06 | Map Dashboard vị trí - màn hình | Minh họa |
 | MOD01.07 | Thư viện báo cáo quản trị chuẩn | Ảnh thật |
 | MOD01.08 | Xuất PDF/Excel & lịch gửi báo cáo tự động | Minh họa |

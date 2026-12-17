@@ -30,9 +30,15 @@
   function brandbar(label) {
     return `<div class="brandbar"><span><b>GOADS</b> × Bizman Media</span><span>${esc(label)}</span></div>`;
   }
+  const PT = [["Làm gì", "what"], ["Lợi ích", "value"], ["Ví dụ", "eg"]];
+  function pointsHtml(f) {
+    const p = (window.FEATURE_POINTS || {})[f.id];
+    if (!p) return `<p>${esc(f.description)}</p>`;
+    return `<dl class="pts">${PT.map(([l, c], i) => `<div class="${c}"><dt>${l}</dt><dd>${esc(p[i])}</dd></div>`).join("")}</dl>`;
+  }
   function featCard(f) {
     return `<div class="feat"><div class="shot" data-open="${f.id}"><img src="${esc(f.image)}" alt="${esc(f.name)}" /></div>
-      <div class="code">${esc(f.code)}</div><h3>${esc(f.name)}</h3><p>${esc(f.description)}</p></div>`;
+      <div class="code">${esc(f.code)}</div><h3>${esc(f.name)}</h3>${pointsHtml(f)}</div>`;
   }
 
   function buildSlides(d) {
@@ -161,11 +167,22 @@
     $("count").textContent = `${i + 1} / ${st.slides.length}`;
     $("progress").style.width = `${((i + 1) / st.slides.length) * 100}%`;
     if (push) { try { history.replaceState(null, "", `#${st.slides[i].id}`); } catch (_) {} }
-    markToc(i);
+    markToc(i); notesSync();
   }
+  // ---------- ghi chú trình bày ----------
+  const chan = typeof BroadcastChannel !== "undefined" ? new BroadcastChannel("goads-deck") : null;
+  function notesSync() {
+    const s = st.slides[st.idx]; if (!s) return;
+    if ($("notes") && !$("notes").hidden) $("notes-body").innerHTML = window.DECK_NOTES.html(s.id, st.byId);
+    if ($("notes-title")) $("notes-title").textContent = `Ghi chú · slide ${st.idx + 1}/${st.slides.length}`;
+    if (chan) chan.postMessage({ type: "slide", i: st.idx, id: s.id, order: st.slides.map((x) => x.id), titles: Object.fromEntries(st.slides.map((x) => [x.id, x.title])) });
+  }
+  function toggleNotes() { const n = $("notes"); n.hidden = !n.hidden; document.body.classList.toggle("with-notes", !n.hidden); notesSync(); fit(); }
+  function openPresenter() { window.open("presenter.html", "goads-presenter", "width=760,height=900"); setTimeout(notesSync, 800); }
   const goId = (id) => { const k = st.slides.findIndex((s) => s.id === id); if (k >= 0) show(k); };
   function fit() {
-    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    const w = window.innerWidth - (document.body.classList.contains("with-notes") ? 440 : 0);
+    const s = Math.min(w / 1920, window.innerHeight / 1080);
     $("stage").style.transform = `scale(${s})`;
   }
 
@@ -187,7 +204,7 @@
   function openViewer(list, i) { st.view = list; st.vi = i; paintViewer(); $("viewer").hidden = false; }
   function paintViewer() {
     const f = st.view[st.vi]; if (!f) return;
-    $("v-img").src = f.image; $("v-name").textContent = f.name; $("v-desc").textContent = f.description;
+    $("v-img").src = f.image; $("v-name").textContent = f.name; $("v-desc").innerHTML = f.id ? pointsHtml(f) : esc(f.description);
     $("v-tags").innerHTML = [f.code, f.modName, f.group].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("");
     $("v-foot").textContent = `${st.vi + 1} / ${st.view.length} · dùng phím ← → để chuyển, Esc để đóng`;
   }
@@ -224,6 +241,7 @@
     $("btn-lib").onclick = () => openLib("all");
     $("btn-toc").onclick = () => { $("toc").hidden = false; };
     $("btn-full").onclick = toggleFull;
+    $("btn-notes").onclick = toggleNotes; $("btn-pres").onclick = openPresenter; $("notes-close").onclick = toggleNotes;
     $("v-prev").onclick = () => { st.vi = (st.vi - 1 + st.view.length) % st.view.length; paintViewer(); };
     $("v-next").onclick = () => { st.vi = (st.vi + 1) % st.view.length; paintViewer(); };
     $("viewer").addEventListener("click", (e) => { if (e.target.id === "viewer" || e.target.classList.contains("v-body")) $("viewer").hidden = true; });
@@ -245,6 +263,8 @@
       else if (e.key === "l" || e.key === "L" || e.key === "/") { e.preventDefault(); openLib("all"); }
       else if (e.key === "m" || e.key === "M") { $("toc").hidden = false; }
       else if (e.key === "f" || e.key === "F") toggleFull();
+      else if (e.key === "n" || e.key === "N") toggleNotes();
+      else if (e.key === "p" || e.key === "P") openPresenter();
     });
     let hideT; const dock = $("dock");
     const wake = () => { dock.classList.add("show"); clearTimeout(hideT); hideT = setTimeout(() => dock.classList.remove("show"), 2600); };
@@ -252,6 +272,7 @@
   }
   function toggleFull() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
 
+  if (chan) chan.onmessage = (e) => { const m = e.data; if (m.type === "go") show(st.idx + m.d); else if (m.type === "hello") notesSync(); };
   async function init() {
     const d = await (await fetch("data/system.json", { cache: "no-store" })).json(); st.data = d;
     const ts = Date.now(); // cache-bust every asset path so regenerated images always show

@@ -1,6 +1,6 @@
 # WorkForce Enterprise — Interactive System Presentation
 
-> **Bản trình bày chính: `index.html`** (25 slide, nền 16:9, font Be Vietnam Pro đóng gói trong `fonts/`). Phím: ←/→ chuyển slide, **L** mở Thư viện 155 chức năng (có tìm kiếm, xem ảnh lớn), **M** mục lục, **F** toàn màn hình.
+> **Bản trình bày chính: `index.html`** (25 slide, nền 16:9, font Be Vietnam Pro đóng gói trong `fonts/`). Phím: ←/→ chuyển slide, **L** mở Thư viện 155 chức năng (có tìm kiếm, xem ảnh lớn), **M** mục lục, **F** toàn màn hình, **N** hiện ghi chú trình bày bên phải, **P** mở cửa sổ người trình bày (xem ghi chú + hẹn giờ trên màn hình riêng, đồng bộ với slide). Ghi chú nằm ở `js/notes.js`.
 > Bản tra cứu đầy đủ 190 slide cũ: `explorer.html`.
 
 Website trình bày một trang (SPA) cho hồ sơ **GOADS × Bizman Media**: 09 modules · 13 phân hệ · 155 chức năng.

@@ -19,6 +19,8 @@
       <span class="sep"></span>
       <button id="btn-toc" title="Mục lục (M)">Mục lục</button>
       <button id="btn-lib" class="accent" title="Thư viện chức năng (L)">Thư viện 155 chức năng</button>
+      <button id="btn-notes" title="Ghi chú trình bày (N)">Ghi chú</button>
+      <button id="btn-pres" title="Cửa sổ người trình bày (P)">Người trình bày</button>
       <button id="btn-full" title="Toàn màn hình (F)">⛶</button>
     </div>
 
@@ -56,6 +58,9 @@
       <button class="v-nav v-next" id="v-next">›</button>
     </div>
 
+    <aside class="notes" id="notes" hidden><div class="notes-head"><b id="notes-title">Ghi chú</b><button class="x" id="notes-close" title="Đóng (N)">✕</button></div><div class="notes-body" id="notes-body"></div></aside>
+    <script src="js/notes.js"></script>
+    <script src="js/points.js"></script>
     <script src="js/deck.js"></script>
   </body>
 </html>

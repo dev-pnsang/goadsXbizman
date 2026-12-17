@@ -173,7 +173,7 @@ function flow(rng, cfg, f) {
 
 // ---------- layouts ----------
 function featureHtml(f, mid) {
-  if (CUSTOM[f.id]) { const c = CUSTOM[f.id]; return shell(mid, MODS[mid], c.act, c.inner(f), f.name, mid === 'mod09' ? Math.max(0, c.act - 1) : [0, 1, 0, 0, 3, 0, 0][c.act]); }
+  if (CUSTOM[f.id]) { const c = CUSTOM[f.id]; return shell(mid, MODS[mid], c.act, c.inner(f), f.name, c.tab ?? (mid === 'mod09' ? Math.max(0, c.act - 1) : [0, 1, 0, 0, 3, 0, 0][c.act])); }
   const cfg = MODS[mid]; const rng = mk(f.id); const h = hash(f.id); const n = f.name;
   const has = (re) => re.test(n);
   let kind = 'table';
@@ -222,12 +222,12 @@ function archHtml() {
   </div></body>`;
 }
 const HELP = { esc, chip, head: headBlock, kpi: kpiRow, barChart, donut, SITES, CUST, CAMP, PEOPLE, map: () => map(mk('m'), null), mkr: mk };
-const CUSTOM = { ...(await import('./custom89.mjs')).default(HELP), ...(await import('./custom_map.mjs')).default(HELP) };
+const CUSTOM = { ...(await import('./custom89.mjs')).default(HELP), ...(await import('./custom_map.mjs')).default(HELP), ...(await import('./rest1.mjs')).default(HELP), ...(await import('./rest2.mjs')).default(HELP) };
 // ---------- main ----------
 const b = await chromium.launch(); const pg = await (await b.newContext({ viewport: { width: 1600, height: 900 } })).newPage();
 const out = async (path, html) => { await pg.setContent(html, { waitUntil: 'load' }); await pg.screenshot({ path, type: 'jpeg', quality: 88 }); };
 let n = 0;
-const COVER_FEAT = { mod09: 'mod09-06', mod08: 'mod08-13' };
+const COVER_FEAT = { mod09: 'mod09-06', mod08: 'mod08-13', mod03: 'mod03-12', mod06: 'mod06-07', mod07: 'mod07-03' };
 const miniDash = (mid) => { if (COVER_FEAT[mid]) { const ff = sys.modules.flatMap((x) => x.subsystems.flatMap((y) => y.features)).find((x) => x.id === COVER_FEAT[mid]); return win(featureHtml(ff, mid), 0.62); } const cfg = MODS[mid]; const f = { id: 'cv' + mid, name: sys.modules.find((m) => m.id === mid).name, description: sys.modules.find((m) => m.id === mid).desc }; return win(featureHtml(f, mid), 0.62); };
 for (const m of sys.modules) {
   for (const s of m.subsystems) for (const f of s.features) {

@@ -2075,7 +2075,7 @@
               "code": "MOD08.15",
               "name": "Chân dung khán giả & chỉ số tiếp cận (Impressions, Reach, CPM)",
               "group": "AI Camera",
-              "description": "Nhóm tuổi/giới tính ước lượng, ghép nhật ký phát để tính hiệu quả từng quảng cáo",
+              "description": "Nhóm tuổi/giới tính đo lường, ghép nhật ký phát để tính hiệu quả từng quảng cáo",
               "priority": "Should Have",
               "image": "assets/features/mod08-15.jpg",
               "gallery": [
